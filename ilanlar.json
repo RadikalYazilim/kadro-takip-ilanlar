@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "alinma": "2026-12-23",
+ "alinma": "2026-12-24",
  "ilanlar": [
   {
    "kurum": "İstanbul İli Zeytinburnu Belediye Başkanlığı",
@@ -100,12 +100,9 @@
    "yayin": "2026-12-09",
    "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4-8.pdf",
    "tur": "akademik",
-   "baslangic": "2026-12-09",
-   "sonBasvuru": "2026-12-23",
    "kadrolar": [
     {
-     "unvan": "Öğretim Üyesi",
-     "adet": 20,
+     "unvan": "Akademik personel",
      "sartlar": []
     }
    ]
@@ -127,27 +124,9 @@
    "yayin": "2026-12-09",
    "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4-10.pdf",
    "tur": "akademik",
-   "baslangic": "2026-12-09",
-   "sonBasvuru": "2026-12-23",
    "kadrolar": [
     {
-     "unvan": "Öğretim Elemanı",
-     "adet": 4,
-     "sartlar": []
-    }
-   ]
-  },
-  {
-   "kurum": "İnönü Üniversitesi",
-   "yayin": "2026-12-09",
-   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4-10.pdf",
-   "tur": "akademik",
-   "baslangic": "2026-12-09",
-   "sonBasvuru": "2026-12-23",
-   "kadrolar": [
-    {
-     "unvan": "Öğretim Üyesi",
-     "adet": 23,
+     "unvan": "Akademik personel",
      "sartlar": []
     }
    ]
@@ -156,13 +135,10 @@
    "kurum": "Munzur Üniversitesi",
    "yayin": "2026-12-09",
    "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4-11.pdf",
-   "tur": "sozlesmeli",
-   "baslangic": "2026-12-09",
-   "sonBasvuru": "2026-12-23",
+   "tur": "akademik",
    "kadrolar": [
     {
-     "unvan": "Sözleşmeli Personel",
-     "adet": 10,
+     "unvan": "Akademik personel",
      "sartlar": []
     }
    ]
@@ -2823,6 +2799,78 @@
    "kadrolar": [
     {
      "unvan": "Öğretim Üyesi Alımı İlanı",
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "İstanbul Beykent Üniversitesi",
+   "yayin": "2026-12-24",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-4-11.pdf",
+   "tur": "akademik",
+   "kadrolar": [
+    {
+     "unvan": "Akademik personel",
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Samsun Üniversitesi",
+   "yayin": "2026-12-24",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-4-13.pdf",
+   "tur": "sozlesmeli",
+   "baslangic": "2026-12-24",
+   "sonBasvuru": "2027-01-07",
+   "kadrolar": [
+    {
+     "unvan": "Sözleşmeli Personel",
+     "adet": 1,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Giresun Üniversitesi",
+   "yayin": "2026-12-24",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-4-14.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-24",
+   "sonBasvuru": "2027-01-08",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Üyesi",
+     "adet": 23,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Ankara Hacı Bayram Veli Üniversitesi",
+   "yayin": "2026-12-24",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-4-15.pdf",
+   "tur": "sozlesmeli",
+   "baslangic": "2026-12-24",
+   "sonBasvuru": "2027-01-07",
+   "kadrolar": [
+    {
+     "unvan": "Sözleşmeli Personel",
+     "adet": 13,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Iğdır Üniversitesi",
+   "yayin": "2026-12-24",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261224-4-16.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-24",
+   "sonBasvuru": "2027-01-08",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Üyesi",
+     "adet": 39,
      "sartlar": []
     }
    ]
