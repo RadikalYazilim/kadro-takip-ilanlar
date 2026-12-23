@@ -1,0 +1,2831 @@
+{
+ "surum": 1,
+ "alinma": "2026-12-23",
+ "ilanlar": [
+  {
+   "kurum": "İstanbul İli Zeytinburnu Belediye Başkanlığı",
+   "yayin": "2026-12-09",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4-7.pdf",
+   "tur": "belediye",
+   "il": "İstanbul",
+   "baslangic": "2027-01-11",
+   "sonBasvuru": "2027-01-13",
+   "sinav": "2027-02-01",
+   "kadrolar": [
+    {
+     "unvan": "Zabıta Memuru",
+     "adet": 27,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Herhangi bir önlisans programından mezun olmak.",
+       "duzey": "onlisans",
+       "bolumler": []
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P93, taban puan 70",
+       "tur": "P93",
+       "enAz": 70,
+       "yillar": [
+        2026
+       ]
+      },
+      {
+       "t": "cinsiyet",
+       "metin": "Cinsiyeti: Erkek",
+       "deger": "Erkek"
+      },
+      {
+       "t": "yas",
+       "metin": "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak",
+       "esas": "2027-02-01",
+       "doldurmamis": 30
+      },
+      {
+       "t": "belirsiz",
+       "baslik": "Boy ve kilo",
+       "metin": "erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak",
+       "neden": "Boy ve kilo bilgisi profilde tutulmuyor, ilandan kontrol et."
+      }
+     ]
+    },
+    {
+     "unvan": "Zabıta Memuru",
+     "adet": 3,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Herhangi bir önlisans programından mezun olmak.",
+       "duzey": "onlisans",
+       "bolumler": []
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P93, taban puan 70",
+       "tur": "P93",
+       "enAz": 70,
+       "yillar": [
+        2026
+       ]
+      },
+      {
+       "t": "cinsiyet",
+       "metin": "Cinsiyeti: Kadın",
+       "deger": "Kadın"
+      },
+      {
+       "t": "yas",
+       "metin": "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak",
+       "esas": "2027-02-01",
+       "doldurmamis": 30
+      },
+      {
+       "t": "belirsiz",
+       "baslik": "Boy ve kilo",
+       "metin": "erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak",
+       "neden": "Boy ve kilo bilgisi profilde tutulmuyor, ilandan kontrol et."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kurum": "Ankara Hacı Bayram Veli Üniversitesi",
+   "yayin": "2026-12-09",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4-8.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-09",
+   "sonBasvuru": "2026-12-23",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Üyesi",
+     "adet": 20,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Biruni Üniversitesi",
+   "yayin": "2026-12-09",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4-9.pdf",
+   "tur": "akademik",
+   "kadrolar": [
+    {
+     "unvan": "Akademik personel",
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "İnönü Üniversitesi",
+   "yayin": "2026-12-09",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4-10.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-09",
+   "sonBasvuru": "2026-12-23",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Elemanı",
+     "adet": 4,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "İnönü Üniversitesi",
+   "yayin": "2026-12-09",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4-10.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-09",
+   "sonBasvuru": "2026-12-23",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Üyesi",
+     "adet": 23,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Munzur Üniversitesi",
+   "yayin": "2026-12-09",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261209-4-11.pdf",
+   "tur": "sozlesmeli",
+   "baslangic": "2026-12-09",
+   "sonBasvuru": "2026-12-23",
+   "kadrolar": [
+    {
+     "unvan": "Sözleşmeli Personel",
+     "adet": 10,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Bursa Teknik Üniversitesi",
+   "yayin": "2026-12-10",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-13.pdf",
+   "tur": "sozlesmeli",
+   "baslangic": "2026-12-10",
+   "sonBasvuru": "2026-12-28",
+   "kadrolar": [
+    {
+     "unvan": "Sözleşmeli Destek Personeli",
+     "adet": 2,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Karabük İli Safranbolu Belediye Başkanlığı",
+   "yayin": "2026-12-10",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-16.pdf",
+   "tur": "belediye",
+   "il": "Karabük",
+   "baslangic": "2027-01-25",
+   "sonBasvuru": "2027-01-27",
+   "sinav": "2027-02-22",
+   "kadrolar": [
+    {
+     "unvan": "Şehir Plancısı",
+     "adet": 1,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Şehir ve Bölge Planlama lisans programından mezun olmak.",
+       "duzey": "lisans",
+       "bolumler": [
+        "Şehir ve Bölge Planlama"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P3, taban puan 70",
+       "tur": "P3",
+       "enAz": 70,
+       "yillar": [
+        2026
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kurum": "Niğde İli Bozköy Belediye Başkanlığı",
+   "yayin": "2026-12-10",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-17.pdf",
+   "tur": "belediye",
+   "il": "Niğde",
+   "baslangic": "2027-01-18",
+   "sonBasvuru": "2027-01-20",
+   "sinav": "2027-02-04",
+   "kadrolar": [
+    {
+     "unvan": "Zabıta Memuru",
+     "adet": 1,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Lisans düzeyinde eğitim veren kurumların antrenörlük eğitimi, beden eğitimi ve spor öğretmenliği, spor yöneticiliği, egzersiz ve spor bilimleri, rekreasyon, engellilerde beden eğitimi ve spor öğretmenliği, engellilerde egzersiz ve spor bilimleri programlarının birinden mezun olmak,",
+       "duzey": "lisans",
+       "bolumler": [
+        "kurumların antrenörlük eğitimi",
+        "beden eğitimi ve spor öğretmenliği",
+        "spor yöneticiliği",
+        "egzersiz ve spor bilimleri",
+        "rekreasyon",
+        "engellilerde beden eğitimi ve spor öğretmenliği",
+        "engellilerde egzersiz ve spor bilimleri"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P3, taban puan 65",
+       "tur": "P3",
+       "enAz": 65,
+       "yillar": [
+        2026
+       ]
+      },
+      {
+       "t": "yas",
+       "metin": "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak",
+       "esas": "2027-02-04",
+       "doldurmamis": 30
+      },
+      {
+       "t": "belirsiz",
+       "baslik": "Boy ve kilo",
+       "metin": "erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak",
+       "neden": "Boy ve kilo bilgisi profilde tutulmuyor, ilandan kontrol et."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kurum": "Nükleer Düzenleme Kurumu",
+   "yayin": "2026-12-10",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-18.pdf",
+   "tur": "memur",
+   "baslangic": "2026-12-21",
+   "sonBasvuru": "2026-12-31",
+   "kadrolar": [
+    {
+     "unvan": "Veri Hazırlama ve Kontrol İşletmeni",
+     "adet": 7,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Alanya Alaaddin Keykubat Üniversitesi",
+   "yayin": "2026-12-10",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-19.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-10",
+   "sonBasvuru": "2026-12-24",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Üyesi",
+     "adet": 16,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Alanya Alaaddin Keykubat Üniversitesi",
+   "yayin": "2026-12-10",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-19.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-10",
+   "sonBasvuru": "2026-12-24",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Elemanı",
+     "adet": 3,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Kocaeli Sağlık ve Teknoloji Üniversitesi",
+   "yayin": "2026-12-10",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-20.pdf",
+   "tur": "akademik",
+   "kadrolar": [
+    {
+     "unvan": "Akademik personel",
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Sinop Üniversitesi",
+   "yayin": "2026-12-10",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-21.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-10",
+   "sonBasvuru": "2026-12-24",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Üyesi",
+     "adet": 7,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Sinop Üniversitesi",
+   "yayin": "2026-12-10",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261210-4-21.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-10",
+   "sonBasvuru": "2026-12-24",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Elemanı",
+     "adet": 7,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Antalya Belek Üniversitesi",
+   "yayin": "2026-12-11",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-12.pdf",
+   "tur": "akademik",
+   "kadrolar": [
+    {
+     "unvan": "Akademik personel",
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Çanakkale Onsekiz Mart Üniversitesi",
+   "yayin": "2026-12-11",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-13.pdf",
+   "tur": "sozlesmeli",
+   "baslangic": "2026-12-11",
+   "sonBasvuru": "2026-12-25",
+   "kadrolar": [
+    {
+     "unvan": "Sözleşmeli Personel",
+     "adet": 2,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Marmara Üniversitesi",
+   "yayin": "2026-12-11",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-15.pdf",
+   "tur": "sozlesmeli",
+   "baslangic": "2026-12-11",
+   "sonBasvuru": "2026-12-25",
+   "kadrolar": [
+    {
+     "unvan": "Sözleşmeli Personel",
+     "adet": 3,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Boğaziçi Üniversitesi",
+   "yayin": "2026-12-11",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-16.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-11",
+   "sonBasvuru": "2026-12-25",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Üyesi",
+     "adet": 5,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Mudanya Üniversitesi",
+   "yayin": "2026-12-11",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261211-4-20.pdf",
+   "tur": "akademik",
+   "kadrolar": [
+    {
+     "unvan": "Akademik personel",
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Kırklareli Üniversitesi",
+   "yayin": "2026-12-12",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261212-4-8.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-12",
+   "sonBasvuru": "2026-12-26",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Elemanı",
+     "adet": 25,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Cumhurbaşkanlığı Siber Güvenlik Başkanlığı",
+   "yayin": "2026-12-14",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-1.pdf",
+   "tur": "sozlesmeli",
+   "baslangic": "2026-12-14",
+   "sonBasvuru": "2026-12-25",
+   "kadrolar": [
+    {
+     "unvan": "Sözleşmeli Personel Alımı İlanı",
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Balıkesir Üniversitesi",
+   "yayin": "2026-12-14",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-2.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-14",
+   "sonBasvuru": "2026-12-28",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Üyesi",
+     "adet": 5,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "İpekyolu Kalkınma Ajansı",
+   "yayin": "2026-12-14",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-3.pdf",
+   "tur": "sozlesmeli",
+   "baslangic": "2027-01-06",
+   "sonBasvuru": "2027-01-20",
+   "kadrolar": [
+    {
+     "unvan": "Sözleşmeli Personel",
+     "adet": 2,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Tarım ve Orman Bakanlığı Orman Genel Müdürlüğü",
+   "yayin": "2026-12-14",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-4.pdf",
+   "tur": "sozlesmeli",
+   "baslangic": "2026-12-14",
+   "sonBasvuru": "2026-12-28",
+   "kadrolar": [
+    {
+     "unvan": "Sözleşmeli Personel",
+     "adet": 76,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Atatürk Üniversitesi",
+   "yayin": "2026-12-14",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-7.pdf",
+   "tur": "sozlesmeli",
+   "baslangic": "2026-12-14",
+   "sonBasvuru": "2026-12-28",
+   "kadrolar": [
+    {
+     "unvan": "Sözleşmeli Personel",
+     "adet": 5,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Gazi Üniversitesi",
+   "yayin": "2026-12-14",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-8.pdf",
+   "tur": "sozlesmeli",
+   "baslangic": "2026-12-14",
+   "sonBasvuru": "2026-12-29",
+   "kadrolar": [
+    {
+     "unvan": "Sözleşmeli Personel",
+     "adet": 20,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "İstanbul Atlas Üniversitesi",
+   "yayin": "2026-12-14",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-9.pdf",
+   "tur": "akademik",
+   "kadrolar": [
+    {
+     "unvan": "Akademik personel",
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Kafkas Üniversitesi",
+   "yayin": "2026-12-14",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-10.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-14",
+   "sonBasvuru": "2026-12-28",
+   "kadrolar": [
+    {
+     "unvan": "Kafkas Üniversitesi 24 Öğretim Elemanı Alacak",
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Süleyman Demirel Üniversitesi",
+   "yayin": "2026-12-14",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-11.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-14",
+   "sonBasvuru": "2026-12-28",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Üyesi",
+     "adet": 6,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Süleyman Demirel Üniversitesi",
+   "yayin": "2026-12-14",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-11.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-14",
+   "sonBasvuru": "2026-12-28",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Elemanı",
+     "adet": 7,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Şırnak Üniversitesi",
+   "yayin": "2026-12-14",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261214-4-12.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-14",
+   "sonBasvuru": "2026-12-28",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Üyesi",
+     "adet": 6,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Adalet Bakanlığı",
+   "yayin": "2026-12-15",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-2.pdf",
+   "tur": "sozlesmeli",
+   "baslangic": "2026-12-15",
+   "sonBasvuru": "2026-12-29",
+   "kadrolar": [
+    {
+     "unvan": "Sözleşmeli Bilişim Personeli",
+     "adet": 22,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Adalet Bakanlığı",
+   "yayin": "2026-12-15",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-2.pdf",
+   "tur": "sozlesmeli",
+   "baslangic": "2026-12-15",
+   "sonBasvuru": "2026-12-29",
+   "kadrolar": [
+    {
+     "unvan": "Sözleşmeli Mühendis",
+     "adet": 18,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Giresun Üniversitesi",
+   "yayin": "2026-12-15",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-10.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-15",
+   "sonBasvuru": "2026-12-29",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Üyesi",
+     "adet": 16,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Hacettepe Üniversitesi",
+   "yayin": "2026-12-15",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-11.pdf",
+   "tur": "sozlesmeli",
+   "baslangic": "2026-12-15",
+   "sonBasvuru": "2026-12-30",
+   "kadrolar": [
+    {
+     "unvan": "Sözleşmeli Bilişim Personeli",
+     "adet": 3,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "İstanbul Topkapı Üniversitesi",
+   "yayin": "2026-12-15",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-12.pdf",
+   "tur": "akademik",
+   "kadrolar": [
+    {
+     "unvan": "Akademik personel",
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Kapadokya Üniversitesi",
+   "yayin": "2026-12-15",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-13.pdf",
+   "tur": "akademik",
+   "kadrolar": [
+    {
+     "unvan": "Akademik personel",
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Mardin Artuklu Üniversitesi",
+   "yayin": "2026-12-15",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-14.pdf",
+   "tur": "sozlesmeli",
+   "baslangic": "2026-12-15",
+   "sonBasvuru": "2026-12-29",
+   "kadrolar": [
+    {
+     "unvan": "Sözleşmeli Personel",
+     "adet": 2,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "İbn Haldun Üniversitesi",
+   "yayin": "2026-12-15",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-15.pdf",
+   "tur": "akademik",
+   "kadrolar": [
+    {
+     "unvan": "Akademik personel",
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Orta Doğu Teknik Üniversitesi",
+   "yayin": "2026-12-15",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-16.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-15",
+   "sonBasvuru": "2026-12-29",
+   "kadrolar": [
+    {
+     "unvan": "Araştırma Görevlisi",
+     "adet": 30,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Orta Doğu Teknik Üniversitesi",
+   "yayin": "2026-12-15",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-16.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-15",
+   "sonBasvuru": "2026-12-29",
+   "kadrolar": [
+    {
+     "unvan": "Uygulamalı Birim Öğretim Elemanı",
+     "adet": 5,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Orta Doğu Teknik Üniversitesi",
+   "yayin": "2026-12-15",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-16.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-15",
+   "sonBasvuru": "2026-12-29",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Üyesi",
+     "adet": 4,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Yüksek İhtisas Üniversitesi",
+   "yayin": "2026-12-15",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261215-4-17.pdf",
+   "tur": "akademik",
+   "kadrolar": [
+    {
+     "unvan": "Akademik personel",
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "İhsan Doğramacı Bilkent Üniversitesi",
+   "yayin": "2026-12-16",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-9.pdf",
+   "tur": "akademik",
+   "kadrolar": [
+    {
+     "unvan": "Akademik personel",
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "İstanbul Rumeli Üniversitesi",
+   "yayin": "2026-12-16",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-10.pdf",
+   "tur": "akademik",
+   "kadrolar": [
+    {
+     "unvan": "Akademik personel",
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Boğaziçi Üniversitesi",
+   "yayin": "2026-12-16",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-15.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-16",
+   "sonBasvuru": "2026-12-30",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Elemanı",
+     "adet": 2,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Bolu Abant İzzet Baysal Üniversitesi",
+   "yayin": "2026-12-16",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-16.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-16",
+   "sonBasvuru": "2026-12-30",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Üyesi",
+     "adet": 64,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Türkiye Uluslararası İslam, Bilim ve Teknoloji Üniversitesi",
+   "yayin": "2026-12-16",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261216-4-17.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-16",
+   "sonBasvuru": "2026-12-30",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Elemanı",
+     "adet": 1,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Hazine ve Maliye Bakanlığı Vergi Denetim Kurulu Başkanlığı",
+   "yayin": "2026-12-17",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-3.pdf",
+   "tur": "memur",
+   "baslangic": "2027-03-01",
+   "sonBasvuru": "2027-03-12",
+   "kadrolar": [
+    {
+     "unvan": "Vergi Müfettiş Yardımcısı",
+     "adet": 100,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Tarım ve Orman Bakanlığı Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
+   "yayin": "2026-12-17",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-5.pdf",
+   "tur": "sozlesmeli",
+   "baslangic": "2026-12-17",
+   "sonBasvuru": "2026-12-27",
+   "kadrolar": [
+    {
+     "unvan": "Sözleşmeli Bilişim Personeli",
+     "adet": 8,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Beykoz Üniversitesi",
+   "yayin": "2026-12-17",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-7.pdf",
+   "tur": "akademik",
+   "kadrolar": [
+    {
+     "unvan": "Akademik personel",
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "İstanbul Gelişim Üniversitesi",
+   "yayin": "2026-12-17",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-10.pdf",
+   "tur": "akademik",
+   "kadrolar": [
+    {
+     "unvan": "Akademik personel",
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Samsun Üniversitesi",
+   "yayin": "2026-12-17",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-11.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-17",
+   "sonBasvuru": "2026-12-31",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Üyesi",
+     "adet": 8,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Samsun Üniversitesi",
+   "yayin": "2026-12-17",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261217-4-11.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-17",
+   "sonBasvuru": "2026-12-31",
+   "kadrolar": [
+    {
+     "unvan": "Araştırma Görevlisi",
+     "adet": 2,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Hazine ve Maliye Bakanlığı Teftiş Başkanlığı",
+   "yayin": "2026-12-18",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-1.pdf",
+   "tur": "memur",
+   "baslangic": "2027-01-04",
+   "sonBasvuru": "2027-01-15",
+   "kadrolar": [
+    {
+     "unvan": "Hazine ve Maliye Müfettiş Yardımcısı",
+     "adet": 6,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "İzmir Yüksek Teknoloji Enstitüsü",
+   "yayin": "2026-12-18",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-2.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-18",
+   "sonBasvuru": "2027-01-01",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Üyesi",
+     "adet": 6,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Adıyaman Belediye Başkanlığı",
+   "yayin": "2026-12-18",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-4.pdf",
+   "tur": "belediye",
+   "il": "Adıyaman",
+   "baslangic": "2027-01-25",
+   "sonBasvuru": "2027-01-27",
+   "sinav": "2027-02-22",
+   "kadrolar": [
+    {
+     "unvan": "Mimar",
+     "adet": 3,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Lisans düzeyinde eğitim veren fakültelerin mimarlık programından mezun olmak.",
+       "duzey": "lisans",
+       "bolumler": [
+        "mimarlık"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P3, taban puan 65",
+       "tur": "P3",
+       "enAz": 65,
+       "yillar": [
+        2026
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kurum": "Atılım Üniversitesi",
+   "yayin": "2026-12-18",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-5.pdf",
+   "tur": "akademik",
+   "kadrolar": [
+    {
+     "unvan": "Akademik personel",
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Erzincan Binali Yıldırım Üniversitesi",
+   "yayin": "2026-12-18",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-6.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-18",
+   "sonBasvuru": "2027-01-04",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Üyesi",
+     "adet": 18,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Kadir Has Üniversitesi",
+   "yayin": "2026-12-18",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-7.pdf",
+   "tur": "akademik",
+   "kadrolar": [
+    {
+     "unvan": "Akademik personel",
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Mersin Büyükşehir Belediye Başkanlığı",
+   "yayin": "2026-12-18",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-8.pdf",
+   "tur": "belediye",
+   "il": "Mersin",
+   "baslangic": "2027-02-15",
+   "sonBasvuru": "2027-02-19",
+   "sinav": "2027-03-16",
+   "kadrolar": [
+    {
+     "unvan": "İtfaiye Eri",
+     "adet": 40,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "İtfaiyecilik ve Sivil Savunma, İtfaiyecilik ve Yangın Güvenliği, Sivil Savunma ve İtfaiyecilik önlisans programlarının birinden mezun olmak,",
+       "duzey": "onlisans",
+       "bolumler": [
+        "İtfaiyecilik ve Sivil Savunma",
+        "İtfaiyecilik ve Yangın Güvenliği",
+        "Sivil Savunma ve İtfaiyecilik"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (C) sınıfı sürücü belgesine sahip olmak",
+       "sinif": "C"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P93, taban puan 60",
+       "tur": "P93",
+       "enAz": 60,
+       "yillar": [
+        2026
+       ]
+      },
+      {
+       "t": "yas",
+       "metin": "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak",
+       "esas": "2027-03-16",
+       "doldurmamis": 30
+      },
+      {
+       "t": "belirsiz",
+       "baslik": "Boy ve kilo",
+       "metin": "erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak",
+       "neden": "Boy ve kilo bilgisi profilde tutulmuyor, ilandan kontrol et."
+      },
+      {
+       "t": "belirsiz",
+       "baslik": "Sağlık",
+       "metin": "Sağlık açısından kapalı mekân, dar alan ve yükseklik gibi fobisi olmamak kaydıyla itfaiye teşkilatının çalışma şartlarına uygun olmak",
+       "neden": "Bu şartı kendin değerlendirmelisin."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kurum": "Bursa Teknik Üniversitesi",
+   "yayin": "2026-12-18",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-11.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-18",
+   "sonBasvuru": "2027-01-01",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Üyesi",
+     "adet": 1,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Gaziantep Üniversitesi",
+   "yayin": "2026-12-18",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261218-4-14.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-18",
+   "sonBasvuru": "2027-01-04",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Üyesi",
+     "adet": 40,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Afyonkarahisar İli Emirdağ Belediye Başkanlığı",
+   "yayin": "2026-12-19",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-11.pdf",
+   "tur": "belediye",
+   "il": "Afyonkarahisar",
+   "baslangic": "2027-01-20",
+   "sonBasvuru": "2027-01-22",
+   "sinav": "2027-01-28",
+   "kadrolar": [
+    {
+     "unvan": "Mühendis",
+     "adet": 1,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Lisans düzeyinde eğitim veren fakültelerin inşaat mühendisliği programından mezun olmak.",
+       "duzey": "lisans",
+       "bolumler": [
+        "inşaat mühendisliği"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P3, taban puan 70",
+       "tur": "P3",
+       "enAz": 70,
+       "yillar": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "unvan": "Mühendis",
+     "adet": 1,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Lisans düzeyinde eğitim veren fakültelerin jeodezi ve fotogrametri mühendisliği, jeodezi ve haritacılık mühendisliği, harita mühendisliği, geomatik mühendisliği programından mezun olmak.",
+       "duzey": "lisans",
+       "bolumler": [
+        "jeodezi ve fotogrametri mühendisliği",
+        "jeodezi ve haritacılık mühendisliği",
+        "harita mühendisliği",
+        "geomatik mühendisliği"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P3, taban puan 70",
+       "tur": "P3",
+       "enAz": 70,
+       "yillar": [
+        2026
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kurum": "Konya Büyükşehir Belediye Başkanlığı",
+   "yayin": "2026-12-19",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-12.pdf",
+   "tur": "belediye",
+   "il": "Konya",
+   "baslangic": "2027-02-09",
+   "sonBasvuru": "2027-02-11",
+   "sinav": "2027-03-23",
+   "kadrolar": [
+    {
+     "unvan": "Mühendis",
+     "adet": 10,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Lisans düzeyinde eğitim veren fakültelerin bilgisayar mühendisliği, yazılım mühendisliği, yapay zeka mühendisliği, yapay zeka ve veri mühendisliği lisans programlarının birinden mezun olmak,",
+       "duzey": "lisans",
+       "bolumler": [
+        "bilgisayar mühendisliği",
+        "yazılım mühendisliği",
+        "yapay zeka mühendisliği",
+        "yapay zeka ve veri mühendisliği"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P3, taban puan 70",
+       "tur": "P3",
+       "enAz": 70,
+       "yillar": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "unvan": "Mühendis",
+     "adet": 2,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Lisans düzeyinde eğitim veren fakültelerin çevre mühendisliği lisans programından mezun olmak,",
+       "duzey": "lisans",
+       "bolumler": [
+        "çevre mühendisliği"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P3, taban puan 70",
+       "tur": "P3",
+       "enAz": 70,
+       "yillar": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "unvan": "Mühendis",
+     "adet": 3,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Lisans düzeyinde eğitim veren fakültelerin elektrik-elektronik mühendisliği lisans programından mezun olmak,",
+       "duzey": "lisans",
+       "bolumler": [
+        "elektrik-elektronik mühendisliği"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P3, taban puan 70",
+       "tur": "P3",
+       "enAz": 70,
+       "yillar": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "unvan": "Mühendis",
+     "adet": 1,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Lisans düzeyinde eğitim veren fakültelerin elektronik ve haberleşme mühendisliği lisans programından mezun olmak,",
+       "duzey": "lisans",
+       "bolumler": [
+        "elektronik ve haberleşme mühendisliği"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P3, taban puan 70",
+       "tur": "P3",
+       "enAz": 70,
+       "yillar": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "unvan": "Mühendis",
+     "adet": 4,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Lisans düzeyinde eğitim veren fakültelerin elektrik mühendisliği lisans programından mezun olmak,",
+       "duzey": "lisans",
+       "bolumler": [
+        "elektrik mühendisliği"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P3, taban puan 70",
+       "tur": "P3",
+       "enAz": 70,
+       "yillar": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "unvan": "Mühendis",
+     "adet": 3,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Lisans düzeyinde eğitim veren fakültelerin endüstri mühendisliği lisans programından mezun olmak,",
+       "duzey": "lisans",
+       "bolumler": [
+        "endüstri mühendisliği"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P3, taban puan 70",
+       "tur": "P3",
+       "enAz": 70,
+       "yillar": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "unvan": "Mühendis",
+     "adet": 2,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Lisans düzeyinde eğitim veren fakültelerin harita mühendisliği lisans programından mezun olmak,",
+       "duzey": "lisans",
+       "bolumler": [
+        "harita mühendisliği"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P3, taban puan 70",
+       "tur": "P3",
+       "enAz": 70,
+       "yillar": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "unvan": "Mühendis",
+     "adet": 15,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Lisans düzeyinde eğitim veren fakültelerin inşaat mühendisliği lisans programından mezun olmak,",
+       "duzey": "lisans",
+       "bolumler": [
+        "inşaat mühendisliği"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P3, taban puan 70",
+       "tur": "P3",
+       "enAz": 70,
+       "yillar": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "unvan": "Mühendis",
+     "adet": 3,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Lisans düzeyinde eğitim veren fakültelerin kimya mühendisliği lisans programından mezun olmak,",
+       "duzey": "lisans",
+       "bolumler": [
+        "kimya mühendisliği"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P3, taban puan 70",
+       "tur": "P3",
+       "enAz": 70,
+       "yillar": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "unvan": "Mühendis",
+     "adet": 9,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Lisans düzeyinde eğitim veren fakültelerin makine mühendisliği lisans programından mezun olmak,",
+       "duzey": "lisans",
+       "bolumler": [
+        "makine mühendisliği"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P3, taban puan 70",
+       "tur": "P3",
+       "enAz": 70,
+       "yillar": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "unvan": "Mimar",
+     "adet": 6,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Lisans düzeyinde eğitim veren fakültelerin mimarlık lisans programından mezun olmak,",
+       "duzey": "lisans",
+       "bolumler": [
+        "mimarlık"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P3, taban puan 70",
+       "tur": "P3",
+       "enAz": 70,
+       "yillar": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "unvan": "İç Mimar",
+     "adet": 2,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Lisans düzeyinde eğitim veren fakültelerin iç mimarlık lisans programından mezun olmak,",
+       "duzey": "lisans",
+       "bolumler": [
+        "iç mimarlık"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P3, taban puan 70",
+       "tur": "P3",
+       "enAz": 70,
+       "yillar": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "unvan": "Peyzaj Mimarı",
+     "adet": 1,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Lisans düzeyinde eğitim veren fakültelerin peyzaj mimarlığı lisans programından mezun olmak,",
+       "duzey": "lisans",
+       "bolumler": [
+        "peyzaj mimarlığı"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P3, taban puan 70",
+       "tur": "P3",
+       "enAz": 70,
+       "yillar": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "unvan": "Şehir Plancısı",
+     "adet": 3,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Lisans düzeyinde eğitim veren fakültelerin Şehir ve Bölge Planlama lisans programından mezun olmak,",
+       "duzey": "lisans",
+       "bolumler": [
+        "Şehir ve Bölge Planlama"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P3, taban puan 70",
+       "tur": "P3",
+       "enAz": 70,
+       "yillar": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "unvan": "Tercüman",
+     "adet": 2,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Lisans düzeyinde eğitim veren fakültelerin İngilizce mütercim ve tercümanlık lisans programından mezun olmak,",
+       "duzey": "lisans",
+       "bolumler": [
+        "İngilizce mütercim ve tercümanlık"
+       ]
+      },
+      {
+       "t": "dil",
+       "metin": "YDS (İngilizce) en az (A) düzeyinde puan almış olmak,",
+       "dil": "İngilizce",
+       "enAz": 90
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P3, taban puan 70",
+       "tur": "P3",
+       "enAz": 70,
+       "yillar": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "unvan": "Tekniker",
+     "adet": 1,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Bilgisayar programcılığı, bilgisayar programlama, bilgisayar teknolojisi, bilgisayar teknolojisi ve programlama önlisans programlarının birinden mezun olmak,",
+       "duzey": "onlisans",
+       "bolumler": [
+        "Bilgisayar programcılığı",
+        "bilgisayar programlama",
+        "bilgisayar teknolojisi",
+        "bilgisayar teknolojisi ve programlama"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P93, taban puan 70",
+       "tur": "P93",
+       "enAz": 70,
+       "yillar": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "unvan": "Tekniker",
+     "adet": 1,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Çevre, çevre sağlığı, çevre koruma, çevre koruma ve kontrol önlisans programlarının birinden mezun olmak,",
+       "duzey": "onlisans",
+       "bolumler": [
+        "Çevre",
+        "çevre sağlığı",
+        "çevre koruma",
+        "çevre koruma ve kontrol"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P93, taban puan 70",
+       "tur": "P93",
+       "enAz": 70,
+       "yillar": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "unvan": "Tekniker",
+     "adet": 1,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Elektrik önlisans programından mezun olmak,",
+       "duzey": "onlisans",
+       "bolumler": [
+        "Elektrik"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P93, taban puan 70",
+       "tur": "P93",
+       "enAz": 70,
+       "yillar": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "unvan": "Tekniker",
+     "adet": 6,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Harita, harita ve kadastro, harita teknikerliği önlisans programlarının birinden mezun olmak,",
+       "duzey": "onlisans",
+       "bolumler": [
+        "Harita",
+        "harita ve kadastro",
+        "harita teknikerliği"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P93, taban puan 65",
+       "tur": "P93",
+       "enAz": 65,
+       "yillar": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "unvan": "Tekniker",
+     "adet": 11,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "İnşaat, inşaat teknikerliği, inşaat teknolojisi önlisans programlarının birinden mezun olmak,",
+       "duzey": "onlisans",
+       "bolumler": [
+        "İnşaat",
+        "inşaat teknikerliği",
+        "inşaat teknolojisi"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P93, taban puan 65",
+       "tur": "P93",
+       "enAz": 65,
+       "yillar": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "unvan": "Tekniker",
+     "adet": 8,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Makine önlisans programından mezun olmak,",
+       "duzey": "onlisans",
+       "bolumler": [
+        "Makine"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P93, taban puan 65",
+       "tur": "P93",
+       "enAz": 65,
+       "yillar": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "unvan": "Memur",
+     "adet": 36,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Fakültelerin kamu yönetimi, siyaset bilimi, siyaset bilimi ve kamu yönetimi, işletme, iktisat lisans programlarının birinden mezun olmak,",
+       "duzey": "lisans",
+       "bolumler": [
+        "kamu yönetimi",
+        "siyaset bilimi",
+        "siyaset bilimi ve kamu yönetimi",
+        "işletme",
+        "iktisat"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P3, taban puan 60",
+       "tur": "P3",
+       "enAz": 60,
+       "yillar": [
+        2026
+       ]
+      }
+     ]
+    },
+    {
+     "unvan": "Memur",
+     "adet": 16,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Mahalli idareler, adalet, hukuk büro yönetimi ve sekreterliği önlisans programlarının birinden mezun olmak,",
+       "duzey": "onlisans",
+       "bolumler": [
+        "Mahalli idareler",
+        "adalet",
+        "hukuk büro yönetimi ve sekreterliği"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P93, taban puan 60",
+       "tur": "P93",
+       "enAz": 60,
+       "yillar": [
+        2026
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kurum": "Konya Büyükşehir Belediye Başkanlığı",
+   "yayin": "2026-12-19",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261219-4-12.pdf",
+   "tur": "belediye",
+   "il": "Konya",
+   "baslangic": "2027-01-25",
+   "sonBasvuru": "2027-01-29",
+   "sinav": "2027-02-22",
+   "kadrolar": [
+    {
+     "unvan": "İtfaiye Eri",
+     "adet": 91,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "İtfaiyecilik ve Yangın Güvenliği, İtfaiyecilik ve Sivil Savunma, Sivil Savunma ve İtfaiyecilik ön lisans programlarının birinden mezun olmak.",
+       "duzey": "onlisans",
+       "bolumler": [
+        "İtfaiyecilik ve Yangın Güvenliği",
+        "İtfaiyecilik ve Sivil Savunma",
+        "Sivil Savunma ve İtfaiyecilik"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (C) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "C"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P93, taban puan 65",
+       "tur": "P93",
+       "enAz": 65,
+       "yillar": [
+        2026
+       ]
+      },
+      {
+       "t": "cinsiyet",
+       "metin": "Cinsiyeti: Erkek",
+       "deger": "Erkek"
+      },
+      {
+       "t": "yas",
+       "metin": "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak",
+       "esas": "2027-02-22",
+       "doldurmamis": 30
+      },
+      {
+       "t": "belirsiz",
+       "baslik": "Boy ve kilo",
+       "metin": "erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak",
+       "neden": "Boy ve kilo bilgisi profilde tutulmuyor, ilandan kontrol et."
+      },
+      {
+       "t": "belirsiz",
+       "baslik": "Sağlık",
+       "metin": "Sağlık açısından kapalı mekân, dar alan ve yükseklik gibi fobisi olmamak kaydıyla itfaiye teşkilatının çalışma şartlarına uygun olmak",
+       "neden": "Bu şartı kendin değerlendirmelisin."
+      }
+     ]
+    },
+    {
+     "unvan": "İtfaiye Eri",
+     "adet": 6,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Mekatronik, Mekatronik Teknolojisi, Otomotiv Teknolojisi, Oto Elektrik-Elektronik, Motor, Makine Motor önlisans programlarının birinden mezun olmak.",
+       "duzey": "onlisans",
+       "bolumler": [
+        "Mekatronik",
+        "Mekatronik Teknolojisi",
+        "Otomotiv Teknolojisi",
+        "Oto Elektrik-Elektronik",
+        "Motor",
+        "Makine Motor"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P93, taban puan 65",
+       "tur": "P93",
+       "enAz": 65,
+       "yillar": [
+        2026
+       ]
+      },
+      {
+       "t": "cinsiyet",
+       "metin": "Cinsiyeti: Erkek",
+       "deger": "Erkek"
+      },
+      {
+       "t": "yas",
+       "metin": "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak",
+       "esas": "2027-02-22",
+       "doldurmamis": 30
+      },
+      {
+       "t": "belirsiz",
+       "baslik": "Boy ve kilo",
+       "metin": "erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak",
+       "neden": "Boy ve kilo bilgisi profilde tutulmuyor, ilandan kontrol et."
+      },
+      {
+       "t": "belirsiz",
+       "baslik": "Sağlık",
+       "metin": "Sağlık açısından kapalı mekân, dar alan ve yükseklik gibi fobisi olmamak kaydıyla itfaiye teşkilatının çalışma şartlarına uygun olmak",
+       "neden": "Bu şartı kendin değerlendirmelisin."
+      }
+     ]
+    },
+    {
+     "unvan": "İtfaiye Eri",
+     "adet": 3,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Elektronik Haberleşme Teknolojisi, Elektronik Haberleşme, Haberleşme, Haberleşme Teknolojisi önlisans programlarının birinden mezun olmak.",
+       "duzey": "onlisans",
+       "bolumler": [
+        "Elektronik Haberleşme Teknolojisi",
+        "Elektronik Haberleşme",
+        "Haberleşme",
+        "Haberleşme Teknolojisi"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P93, taban puan 65",
+       "tur": "P93",
+       "enAz": 65,
+       "yillar": [
+        2026
+       ]
+      },
+      {
+       "t": "cinsiyet",
+       "metin": "Cinsiyeti: Erkek",
+       "deger": "Erkek"
+      },
+      {
+       "t": "yas",
+       "metin": "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak",
+       "esas": "2027-02-22",
+       "doldurmamis": 30
+      },
+      {
+       "t": "belirsiz",
+       "baslik": "Boy ve kilo",
+       "metin": "erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak",
+       "neden": "Boy ve kilo bilgisi profilde tutulmuyor, ilandan kontrol et."
+      },
+      {
+       "t": "belirsiz",
+       "baslik": "Sağlık",
+       "metin": "Sağlık açısından kapalı mekân, dar alan ve yükseklik gibi fobisi olmamak kaydıyla itfaiye teşkilatının çalışma şartlarına uygun olmak",
+       "neden": "Bu şartı kendin değerlendirmelisin."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kurum": "Emniyet Genel Müdürlüğü Polis Akademisi Başkanlığı",
+   "yayin": "2026-12-20",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220-4-1.pdf",
+   "tur": "memur",
+   "baslangic": "2026-12-23",
+   "sonBasvuru": "2026-12-28",
+   "kadrolar": [
+    {
+     "unvan": "Komiser Yardımcısı",
+     "adet": 75,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "İstanbul İli Kadıköy Belediye Başkanlığı",
+   "yayin": "2026-12-20",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220-4-2.pdf",
+   "tur": "belediye",
+   "il": "İstanbul",
+   "baslangic": "2027-03-15",
+   "sonBasvuru": "2027-03-19",
+   "sinav": "2027-04-05",
+   "kadrolar": [
+    {
+     "unvan": "Zabıta Memuru",
+     "adet": 9,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Mesleki ve teknik anadolu liseleri ya da teknik ve endüstri meslek liselerinin herhangi bir alanından mezun olmak.",
+       "duzey": "lise",
+       "bolumler": []
+      },
+      {
+       "t": "belirsiz",
+       "baslik": "Lise türü",
+       "metin": "Mesleki ve teknik anadolu liseleri ya da teknik ve endüstri meslek liselerinin herhangi bir alanından mezun olmak.",
+       "neden": "İlan meslek lisesi mezuniyeti istiyor, lise türü profilde tutulmuyor."
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P94, taban puan 65",
+       "tur": "P94",
+       "enAz": 65,
+       "yillar": [
+        2026
+       ]
+      },
+      {
+       "t": "cinsiyet",
+       "metin": "Cinsiyeti: Erkek",
+       "deger": "Erkek"
+      },
+      {
+       "t": "yas",
+       "metin": "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak",
+       "esas": "2027-04-05",
+       "doldurmamis": 30
+      },
+      {
+       "t": "belirsiz",
+       "baslik": "Boy ve kilo",
+       "metin": "erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak",
+       "neden": "Boy ve kilo bilgisi profilde tutulmuyor, ilandan kontrol et."
+      }
+     ]
+    },
+    {
+     "unvan": "Zabıta Memuru",
+     "adet": 2,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Mesleki ve teknik anadolu liseleri ya da teknik ve endüstri meslek liselerinin herhangi bir alanından mezun olmak.",
+       "duzey": "lise",
+       "bolumler": []
+      },
+      {
+       "t": "belirsiz",
+       "baslik": "Lise türü",
+       "metin": "Mesleki ve teknik anadolu liseleri ya da teknik ve endüstri meslek liselerinin herhangi bir alanından mezun olmak.",
+       "neden": "İlan meslek lisesi mezuniyeti istiyor, lise türü profilde tutulmuyor."
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P94, taban puan 65",
+       "tur": "P94",
+       "enAz": 65,
+       "yillar": [
+        2026
+       ]
+      },
+      {
+       "t": "cinsiyet",
+       "metin": "Cinsiyeti: Kadın",
+       "deger": "Kadın"
+      },
+      {
+       "t": "yas",
+       "metin": "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak",
+       "esas": "2027-04-05",
+       "doldurmamis": 30
+      },
+      {
+       "t": "belirsiz",
+       "baslik": "Boy ve kilo",
+       "metin": "erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak",
+       "neden": "Boy ve kilo bilgisi profilde tutulmuyor, ilandan kontrol et."
+      }
+     ]
+    },
+    {
+     "unvan": "Zabıta Memuru",
+     "adet": 8,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Herhangi bir önlisans programından mezun olmak.",
+       "duzey": "onlisans",
+       "bolumler": []
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (A2) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "A2"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P93, taban puan 65",
+       "tur": "P93",
+       "enAz": 65,
+       "yillar": [
+        2026
+       ]
+      },
+      {
+       "t": "cinsiyet",
+       "metin": "Cinsiyeti: Erkek",
+       "deger": "Erkek"
+      },
+      {
+       "t": "yas",
+       "metin": "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak",
+       "esas": "2027-04-05",
+       "doldurmamis": 30
+      },
+      {
+       "t": "belirsiz",
+       "baslik": "Boy ve kilo",
+       "metin": "erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak",
+       "neden": "Boy ve kilo bilgisi profilde tutulmuyor, ilandan kontrol et."
+      }
+     ]
+    },
+    {
+     "unvan": "Zabıta Memuru",
+     "adet": 2,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Herhangi bir önlisans programından mezun olmak.",
+       "duzey": "onlisans",
+       "bolumler": []
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P93, taban puan 65",
+       "tur": "P93",
+       "enAz": 65,
+       "yillar": [
+        2026
+       ]
+      },
+      {
+       "t": "cinsiyet",
+       "metin": "Cinsiyeti: Kadın",
+       "deger": "Kadın"
+      },
+      {
+       "t": "yas",
+       "metin": "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak",
+       "esas": "2027-04-05",
+       "doldurmamis": 30
+      },
+      {
+       "t": "belirsiz",
+       "baslik": "Boy ve kilo",
+       "metin": "erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak",
+       "neden": "Boy ve kilo bilgisi profilde tutulmuyor, ilandan kontrol et."
+      }
+     ]
+    },
+    {
+     "unvan": "Zabıta Memuru",
+     "adet": 8,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "İktisat, işletme, maliye, çalışma ekonomisi ve endüstri ilişkileri, uluslararası ilişkiler, kamu yönetimi, yerel yönetimler, siyaset bilimi ve kamu yönetimi, siyaset bilimi ve uluslararası ilişkiler lisans programlarının birinden mezun olmak.",
+       "duzey": "lisans",
+       "bolumler": [
+        "İktisat",
+        "işletme",
+        "maliye",
+        "çalışma ekonomisi ve endüstri ilişkileri",
+        "uluslararası ilişkiler",
+        "kamu yönetimi",
+        "yerel yönetimler",
+        "siyaset bilimi ve kamu yönetimi",
+        "siyaset bilimi ve uluslararası ilişkiler"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P3, taban puan 65",
+       "tur": "P3",
+       "enAz": 65,
+       "yillar": [
+        2026
+       ]
+      },
+      {
+       "t": "cinsiyet",
+       "metin": "Cinsiyeti: Erkek",
+       "deger": "Erkek"
+      },
+      {
+       "t": "yas",
+       "metin": "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak",
+       "esas": "2027-04-05",
+       "doldurmamis": 30
+      },
+      {
+       "t": "belirsiz",
+       "baslik": "Boy ve kilo",
+       "metin": "erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak",
+       "neden": "Boy ve kilo bilgisi profilde tutulmuyor, ilandan kontrol et."
+      }
+     ]
+    },
+    {
+     "unvan": "Zabıta Memuru",
+     "adet": 2,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "İktisat, işletme, maliye, çalışma ekonomisi ve endüstri ilişkileri, uluslararası ilişkiler, kamu yönetimi, yerel yönetimler, siyaset bilimi ve kamu yönetimi, siyaset bilimi ve uluslararası ilişkiler lisans programlarının birinden mezun olmak.",
+       "duzey": "lisans",
+       "bolumler": [
+        "İktisat",
+        "işletme",
+        "maliye",
+        "çalışma ekonomisi ve endüstri ilişkileri",
+        "uluslararası ilişkiler",
+        "kamu yönetimi",
+        "yerel yönetimler",
+        "siyaset bilimi ve kamu yönetimi",
+        "siyaset bilimi ve uluslararası ilişkiler"
+       ]
+      },
+      {
+       "t": "ehliyet",
+       "metin": "En az (B) sınıfı sürücü belgesine sahip olmak.",
+       "sinif": "B"
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS P3, taban puan 65",
+       "tur": "P3",
+       "enAz": 65,
+       "yillar": [
+        2026
+       ]
+      },
+      {
+       "t": "cinsiyet",
+       "metin": "Cinsiyeti: Kadın",
+       "deger": "Kadın"
+      },
+      {
+       "t": "yas",
+       "metin": "Sınavın yapıldığı tarihte 30 yaşını doldurmamış olmak",
+       "esas": "2027-04-05",
+       "doldurmamis": 30
+      },
+      {
+       "t": "belirsiz",
+       "baslik": "Boy ve kilo",
+       "metin": "erkeklerde en az 1.67 metre, kadınlarda en az 1.60 metre boyunda olmak",
+       "neden": "Boy ve kilo bilgisi profilde tutulmuyor, ilandan kontrol et."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kurum": "Zonguldak Bülent Ecevit Üniversitesi",
+   "yayin": "2026-12-20",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261220-4-3.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-20",
+   "sonBasvuru": "2027-01-04",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Üyesi",
+     "adet": 95,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı",
+   "yayin": "2026-12-21",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-1.pdf",
+   "tur": "sozlesmeli",
+   "baslangic": "2026-12-21",
+   "sonBasvuru": "2026-12-31",
+   "kadrolar": [
+    {
+     "unvan": "Sözleşmeli Personel",
+     "adet": 30,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "İstanbul Medipol Üniversitesi",
+   "yayin": "2026-12-21",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-2.pdf",
+   "tur": "akademik",
+   "kadrolar": [
+    {
+     "unvan": "Akademik personel",
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "İzmir Ekonomi Üniversitesi",
+   "yayin": "2026-12-21",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-3.pdf",
+   "tur": "akademik",
+   "kadrolar": [
+    {
+     "unvan": "Akademik personel",
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Kültür ve Turizm Bakanlığı Kapadokya Alan Başkanlığı",
+   "yayin": "2026-12-21",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-4.pdf",
+   "tur": "isci",
+   "baslangic": "2026-12-28",
+   "sonBasvuru": "2027-01-11",
+   "kadrolar": [
+    {
+     "unvan": "Sürekli İşçi",
+     "adet": 15,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Necmettin Erbakan Üniversitesi",
+   "yayin": "2026-12-21",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-5.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-21",
+   "sonBasvuru": "2027-01-05",
+   "kadrolar": [
+    {
+     "unvan": "Araştırma Görevlisi",
+     "adet": 1,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Gebze Teknik Üniversitesi",
+   "yayin": "2026-12-21",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-7.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-21",
+   "sonBasvuru": "2027-01-05",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Üyesi",
+     "adet": 5,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "İzmir Demokrasi Üniversitesi",
+   "yayin": "2026-12-21",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-8.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-21",
+   "sonBasvuru": "2027-01-04",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Üyesi",
+     "adet": 6,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "İzmir Demokrasi Üniversitesi",
+   "yayin": "2026-12-21",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-8.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-21",
+   "sonBasvuru": "2027-01-04",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Elemanı",
+     "adet": 6,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Kıyı Emniyeti Genel Müdürlüğü",
+   "yayin": "2026-12-21",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-9.pdf",
+   "tur": "isci",
+   "baslangic": "2026-12-21",
+   "sonBasvuru": "2026-12-25",
+   "kadrolar": [
+    {
+     "unvan": "Sürekli İşçi",
+     "adet": 10,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Kıyı Emniyeti Genel Müdürlüğü",
+   "yayin": "2026-12-21",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-9.pdf",
+   "tur": "isci",
+   "baslangic": "2026-12-21",
+   "sonBasvuru": "2026-12-25",
+   "kadrolar": [
+    {
+     "unvan": "Sürekli İşçi",
+     "adet": 2,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Kültür ve Turizm Bakanlığı Devlet Tiyatroları Genel Müdürlüğü",
+   "yayin": "2026-12-21",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-10.pdf",
+   "tur": "sozlesmeli",
+   "baslangic": "2026-12-21",
+   "sonBasvuru": "2027-01-04",
+   "kadrolar": [
+    {
+     "unvan": "Sözleşmeli Personel",
+     "adet": 3,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Tarsus Üniversitesi",
+   "yayin": "2026-12-21",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-11.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-21",
+   "sonBasvuru": "2027-01-05",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Üyesi",
+     "adet": 7,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Trabzon Üniversitesi",
+   "yayin": "2026-12-21",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-13.pdf",
+   "tur": "sozlesmeli",
+   "baslangic": "2026-12-21",
+   "sonBasvuru": "2027-01-04",
+   "kadrolar": [
+    {
+     "unvan": "Sözleşmeli Personel",
+     "adet": 4,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Yaşar Üniversitesi",
+   "yayin": "2026-12-21",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261221-4-14.pdf",
+   "tur": "akademik",
+   "kadrolar": [
+    {
+     "unvan": "Akademik personel",
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Sağlık Bakanlığı",
+   "yayin": "2026-12-22",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-3.pdf",
+   "tur": "isci",
+   "baslangic": "2026-12-22",
+   "sonBasvuru": "2026-12-28",
+   "kadrolar": [
+    {
+     "unvan": "Sürekli İşçi",
+     "adet": 8939,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Kültür ve Turizm Bakanlığı Vakıflar Genel Müdürlüğü",
+   "yayin": "2026-12-22",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-5.pdf",
+   "tur": "memur",
+   "baslangic": "2026-12-28",
+   "sonBasvuru": "2027-01-15",
+   "kadrolar": [
+    {
+     "unvan": "Müfettiş Yardımcısı",
+     "adet": 8,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Ağrı İbrahim Çeçen Üniversitesi",
+   "yayin": "2026-12-22",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-13.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-22",
+   "sonBasvuru": "2027-01-06",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Üyesi",
+     "adet": 44,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Ağrı İbrahim Çeçen Üniversitesi",
+   "yayin": "2026-12-22",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-13.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-22",
+   "sonBasvuru": "2027-01-06",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Elemanı",
+     "adet": 8,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Ağrı İbrahim Çeçen Üniversitesi",
+   "yayin": "2026-12-22",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-13.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-22",
+   "sonBasvuru": "2027-01-06",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Elemanı",
+     "adet": 1,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Anadolu Üniversitesi",
+   "yayin": "2026-12-22",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-14.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-22",
+   "sonBasvuru": "2027-01-05",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Üyesi",
+     "adet": 30,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Eskişehir Teknik Üniversitesi",
+   "yayin": "2026-12-22",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-15.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-22",
+   "sonBasvuru": "2027-01-06",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Elemanı",
+     "adet": 2,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Eskişehir Teknik Üniversitesi",
+   "yayin": "2026-12-22",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-15.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-22",
+   "sonBasvuru": "2027-01-05",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Üyesi",
+     "adet": 17,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Siirt Üniversitesi",
+   "yayin": "2026-12-22",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261222-4-17.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-22",
+   "sonBasvuru": "2027-01-05",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Elemanı",
+     "adet": 58,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Nuh Naci Yazgan Üniversitesi",
+   "yayin": "2026-12-23",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-2.pdf",
+   "tur": "akademik",
+   "kadrolar": [
+    {
+     "unvan": "Akademik personel",
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Necmettin Erbakan Üniversitesi",
+   "yayin": "2026-12-23",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-10.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-23",
+   "sonBasvuru": "2027-01-07",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Üyesi",
+     "adet": 22,
+     "sartlar": []
+    }
+   ]
+  },
+  {
+   "kurum": "Balıkesir Üniversitesi",
+   "yayin": "2026-12-23",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-11.pdf",
+   "tur": "sozlesmeli",
+   "baslangic": "2026-12-23",
+   "sonBasvuru": "2027-01-06",
+   "kadrolar": [
+    {
+     "unvan": "Koruma ve Güvenlik Görevlisi",
+     "adet": 2,
+     "sartlar": [
+      {
+       "t": "ogrenim",
+       "metin": "Herhangi bir önlisans programından mezun olmak.",
+       "duzey": "onlisans",
+       "bolumler": []
+      },
+      {
+       "t": "kpss",
+       "metin": "2026 KPSS/P93 puan türünden 60 ve üzeri puan almış olmak.",
+       "tur": "P93",
+       "enAz": 60,
+       "yillar": [
+        2026
+       ]
+      },
+      {
+       "t": "belirsiz",
+       "baslik": "Diğer şart",
+       "metin": "Son başvuru tarihi itibarıyla geçerlilik süresi dolmamış silahlı/silahsız özel güvenlik görevlisi kimlik kartına sahip olmak.",
+       "neden": "Bu şartı ilandan kontrol et."
+      },
+      {
+       "t": "belirsiz",
+       "baslik": "Diğer şart",
+       "metin": "10/06/2004 tarihli ve 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanunun 10. maddesinde yer alan şartları taşımak.",
+       "neden": "Bu şartı ilandan kontrol et."
+      },
+      {
+       "t": "dogum",
+       "metin": "01.01.1992-01.01.2002 tarihleri arasında doğmuş olmak.",
+       "ilk": "1992-01-01",
+       "son": "2002-01-01"
+      },
+      {
+       "t": "belirsiz",
+       "baslik": "Diğer şart",
+       "metin": "24 saat esasına göre Üniversitemiz hastanesinde çalıştırılacak olup, vardiyalı ve iç/dış mekânda çalışmasına engel durumu olmamak.",
+       "neden": "Bu şartı ilandan kontrol et."
+      },
+      {
+       "t": "cinsiyet",
+       "metin": "Cinsiyeti: ERKEK",
+       "deger": "Erkek"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kurum": "Sağlık Bilimleri Üniversitesi",
+   "yayin": "2026-12-23",
+   "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261223-4-12.pdf",
+   "tur": "akademik",
+   "baslangic": "2026-12-23",
+   "sonBasvuru": "2027-01-06",
+   "kadrolar": [
+    {
+     "unvan": "Öğretim Üyesi Alımı İlanı",
+     "sartlar": []
+    }
+   ]
+  }
+ ]
+}
