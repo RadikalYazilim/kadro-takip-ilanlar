@@ -128,7 +128,7 @@ def kart(o):
     bas = tarih(x.get("baslangic"))
     if bas and bas > o["gun"] and o["son"]:
         kisi += f", başvuru {gun_ay(bas)} günü başlıyor"
-    return (f'<div class=r>{yaprak(o["son"])}<div class=t><h2>{e(baslik(x))}</h2><p class=c1>{e(kurum)}</p>'
+    return (f'<div class=r>{yaprak(o["son"])}<div class=t><h2>{e(baslik(x))}</h2><p class=c2>{e(kurum)}</p>'
             f'<p class=k>{e(kisi)}</p><p class=c1>{e(ogrenim(x))}</p></div></div>')
 
 
@@ -293,6 +293,12 @@ def main():
         return bitir("ilk", "ilk çalışma, bugünkü liste başlangıç sayıldı", gorulen=hepsi)
     if durum.get("son_paylasim") == str(gun):
         return bitir("yok", "bugün zaten paylaşıldı")
+    # Elle hazırlanmış gönderi varsa o gün için o kullanılır: instagram/hazir/YYYY-MM-DD/
+    elle = BURA / "hazir" / str(gun)
+    if not a.deneme and (elle / "metin.txt").exists():
+        for p in [*sorted(elle.glob("*.jpg")), elle / "metin.txt"]:
+            shutil.copy(p, cikti / p.name)
+        return bitir("hazir", "elle hazırlanmış gönderi", gorulen=durum["gorulen"] | hepsi)
     # Listeden kısa süre düşüp dönen ilan yeniden "yeni" sayılmasın.
     esik = str(gun - dt.timedelta(days=UNUTMA_GUNU))
     gorulen = {k: v for k, v in durum["gorulen"].items() if v >= esik} | hepsi

@@ -1,11 +1,14 @@
 name: Instagram günlük gönderi
 
-# İlan listesi yenilenince günün görsellerini hazırlar. PAYLASIM_ACIK değişkeni
-# "evet" değilse yalnızca hazırlar, hiçbir şey paylaşmaz.
+# İlan listesi yenilenince günün görsellerini hazırlar ve Instagram'da paylaşır.
+# Günde en çok bir gönderi çıkar. INSTAGRAM_TOKEN kayıtlı değilse yalnızca hazırlar.
+# Paylaşımı durdurmak için depoda PAYLASIM_KAPALI değişkenini "evet" yap.
 on:
   push:
     branches: [main]
-    paths: [ilanlar.json]
+    paths: [ilanlar.json, "instagram/hazir/**"]
+  schedule:             # Paylaşım yarım kaldıysa gün içinde yeniden dener (Türkiye 10.23-22.23).
+    - cron: "23 7-19 * * *"
   workflow_dispatch:
 
 concurrency:
@@ -71,7 +74,7 @@ jobs:
 
   paylas:
     needs: hazirla
-    if: needs.hazirla.outputs.sonuc == 'hazir' && vars.PAYLASIM_ACIK == 'evet'
+    if: needs.hazirla.outputs.sonuc == 'hazir' && vars.PAYLASIM_KAPALI != 'evet'
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     # Onaylı paylaşım istenirse bu ortama GitHub'da "Required reviewers" eklenir.
@@ -92,6 +95,10 @@ jobs:
           GUN: ${{ needs.hazirla.outputs.gun }}
           KAYIT: ${{ needs.hazirla.outputs.kayit }}
         run: |
+          if [ -z "$INSTAGRAM_TOKEN" ]; then
+            echo "::notice::INSTAGRAM_TOKEN kayıtlı değil, gönderi hazır ama paylaşılmadı."
+            exit 0
+          fi
           python3 ana/instagram/paylas.py "gorsel/$GUN" \
             "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$KAYIT/$GUN" gorsel/durum.json
       - name: Durumu kaydet
