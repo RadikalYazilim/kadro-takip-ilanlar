@@ -34,20 +34,31 @@ def ortak_kaynak(x):
     return re.fullmatch(r"https?://[^/]+/?", x["kaynak"]) is not None
 
 
-def anahtarlar(x):
-    """Bir ilanı tanıyan anahtarlar. Biri bile önceden görülmüşse ilan yeni değildir;
-    böylece sonradan düzeltilen sayı, unvan ya da tarih ilanı yeniden paylaştırmaz."""
-    k = x["kurum"]
-    if not ortak_kaynak(x):
-        return [f"{k}|{x['kaynak']}"]
+def ilan_izi(x):
+    """Aynı ilanı kaynağından bağımsız tanıyan izler."""
+    k, il = x["kurum"], x.get("il", "")
     unvan = "/".join(sorted({y["unvan"] for y in x["kadrolar"]}))
-    return [f"{k}|{x.get('il', '')}|{unvan}",
-            f"{k}|{x.get('il', '')}|{x.get('baslangic', '')}|{x.get('sonBasvuru', '')}"]
+    return [f"{k}|{il}|{unvan}", f"{k}|{il}|{x.get('baslangic', '')}|{x.get('sonBasvuru', '')}"]
+
+
+def anahtarlar(x):
+    """İlan için duruma yazılan anahtarlar. Kendi adresi olan ilanın izleri "rg:" ile
+    başlar; böylece aynı kurumun iki ayrı Resmî Gazete ilanı birbirine karışmaz."""
+    if ortak_kaynak(x):
+        return ilan_izi(x)
+    return [f"{x['kurum']}|{x['kaynak']}"] + ["rg:" + i for i in ilan_izi(x)]
+
+
+def goruldu(x, gorulen):
+    """Sonradan düzeltilen sayı, unvan ya da tarih, ya da portal ilanının Resmî Gazete'ye
+    bağlanması (ve tersi) ilanı yeniden paylaştırmaz."""
+    iz = ilan_izi(x)
+    aday = iz + ["rg:" + i for i in iz] if ortak_kaynak(x) else [f"{x['kurum']}|{x['kaynak']}"] + iz
+    return any(a in gorulen for a in aday)
 
 
 def yeni_ilanlar(ilanlar, gorulen, gun):
-    return [x for x in ilanlar
-            if not any(a in gorulen for a in anahtarlar(x))
+    return [x for x in ilanlar if not goruldu(x, gorulen)
             and not (x.get("sonBasvuru") and tarih(x["sonBasvuru"]) < gun)]
 
 
@@ -73,8 +84,14 @@ def denetle(x, gun):
         nedenler.append("listede tarih için doğrulama notu var")
         son = None
     if x.get("supheli"):
-        nedenler.append("listede şüpheli işaretli: " + str(x.get("neden", "")))
-        kisi = son = None
+        kodlar = {n.strip() for n in str(x.get("neden", "")).split(",")}
+        nedenler.append("listede şüpheli işaretli: " + ", ".join(sorted(kodlar)))
+        if kodlar - {"tarih_uyusmuyor", "tarih_hesap"}:
+            kisi = None
+        if kodlar - {"sayi_uyusmuyor"}:
+            son = None
+    if x.get("sayiDogrulanmadi"):       # Sayı yalnızca portal başlığında var: yazma, ama hata da sayma.
+        kisi = None
     return kisi, son, nedenler
 
 
@@ -253,6 +270,7 @@ def ciz(govdeler, cikti):
 def main():
     a = argparse.ArgumentParser()
     a.add_argument("liste"); a.add_argument("durum"); a.add_argument("cikti"); a.add_argument("--gun")
+    a.add_argument("--deneme", action="store_true", help="durumu yok sayıp en son yayımlanan ilanları çizer")
     a = a.parse_args()
     veri = json.loads(pathlib.Path(a.liste).read_text(encoding="utf-8"))
     gun = tarih(a.gun) or dt.datetime.now(dt.timezone(dt.timedelta(hours=3))).date()
@@ -264,6 +282,10 @@ def main():
         (cikti / "sonuc.json").write_text(json.dumps({"sonuc": sonuc, "neden": neden, "gun": str(gun), **ek}, ensure_ascii=False, indent=1), encoding="utf-8")
         print(sonuc, "-", neden)
 
+    if a.deneme:
+        son_yayin = max(x["yayin"] for x in veri["ilanlar"] if x.get("yayin", "9") <= veri["alinma"])
+        gun = tarih(veri["alinma"])
+        durum = {"gorulen": {k: "" for x in veri["ilanlar"] if x.get("yayin") != son_yayin for k in anahtarlar(x)[:1]}}
     if veri["alinma"] != str(gun):
         return bitir("yok", f"liste bugünün değil: {veri['alinma']}")
     hepsi = {k: str(gun) for x in veri["ilanlar"] for k in anahtarlar(x)}
