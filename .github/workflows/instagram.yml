@@ -1,0 +1,106 @@
+name: Instagram günlük gönderi
+
+# İlan listesi yenilenince günün görsellerini hazırlar. PAYLASIM_ACIK değişkeni
+# "evet" değilse yalnızca hazırlar, hiçbir şey paylaşmaz.
+on:
+  push:
+    branches: [main]
+    paths: [ilanlar.json]
+  workflow_dispatch:
+
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  hazirla:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    outputs:
+      sonuc: ${{ steps.uret.outputs.sonuc }}
+      gun: ${{ steps.uret.outputs.gun }}
+      kayit: ${{ steps.yukle.outputs.kayit }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Görsel dalını aç
+        run: |
+          git config user.name "kadro-takip-instagram"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git fetch --depth 1 origin instagram; then
+            git worktree add -B instagram ../gorsel origin/instagram
+          else
+            git worktree add --detach ../gorsel
+            git -C ../gorsel checkout --orphan instagram
+            git -C ../gorsel rm -rfq .
+          fi
+      - run: python3 -m pip install --quiet --break-system-packages "pillow>=10,<13"
+      - id: uret
+        run: |
+          python3 instagram/hazirla.py ilanlar.json ../gorsel/durum.json "$RUNNER_TEMP/cikti"
+          python3 - "$RUNNER_TEMP/cikti/sonuc.json" >> "$GITHUB_OUTPUT" <<'PY'
+          import json, sys
+          s = json.load(open(sys.argv[1], encoding="utf-8"))
+          print("sonuc=" + s["sonuc"]); print("gun=" + s["gun"])
+          PY
+          python3 -c 'import json,sys; s=json.load(open(sys.argv[1])); print("**" + s["sonuc"] + "**: " + s["neden"] + "\n"); [print("- " + u) for u in s.get("uyari") or []]' "$RUNNER_TEMP/cikti/sonuc.json" >> "$GITHUB_STEP_SUMMARY"
+      - name: Görselleri yükle
+        id: yukle
+        if: steps.uret.outputs.sonuc == 'hazir' || steps.uret.outputs.sonuc == 'ilk'
+        env:
+          SONUC: ${{ steps.uret.outputs.sonuc }}
+          GUN: ${{ steps.uret.outputs.gun }}
+        run: |
+          cd ../gorsel
+          if [ "$SONUC" = ilk ]; then
+            python3 -c 'import json,sys; g=json.load(open(sys.argv[1]))["gorulen"]; json.dump({"son_paylasim": None, "gorulen": g}, open("durum.json","w"), ensure_ascii=False, indent=0)' "$RUNNER_TEMP/cikti/sonuc.json"
+          else
+            rm -rf "$GUN" && cp -r "$RUNNER_TEMP/cikti" "$GUN"
+          fi
+          git add -A
+          git diff --cached --quiet || git commit -qm "$GUN: $SONUC"
+          git push -q origin HEAD:instagram
+          echo "kayit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Şüpheli liste
+        if: steps.uret.outputs.sonuc == 'durdu'
+        run: echo "::error::Yeni ilanların çoğu şüpheli, gönderi hazırlanmadı." && exit 1
+
+  paylas:
+    needs: hazirla
+    if: needs.hazirla.outputs.sonuc == 'hazir' && vars.PAYLASIM_ACIK == 'evet'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    # Onaylı paylaşım istenirse bu ortama GitHub'da "Required reviewers" eklenir.
+    environment: instagram
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: ana
+      - uses: actions/checkout@v4
+        with:
+          ref: instagram
+          path: gorsel
+      - name: Paylaş
+        env:
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          INSTAGRAM_ID: ${{ vars.INSTAGRAM_ID }}
+          GUN: ${{ needs.hazirla.outputs.gun }}
+          KAYIT: ${{ needs.hazirla.outputs.kayit }}
+        run: |
+          python3 ana/instagram/paylas.py "gorsel/$GUN" \
+            "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$KAYIT/$GUN" gorsel/durum.json
+      - name: Durumu kaydet
+        env:
+          GUN: ${{ needs.hazirla.outputs.gun }}
+        run: |
+          cd gorsel
+          git config user.name "kadro-takip-instagram"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add durum.json
+          git diff --cached --quiet || git commit -qm "$GUN: paylaşıldı"
+          git push -q origin HEAD:instagram
