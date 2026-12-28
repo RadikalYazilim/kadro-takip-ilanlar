@@ -62,6 +62,33 @@ def yeni_ilanlar(ilanlar, gorulen, gun):
             and not (x.get("sonBasvuru") and tarih(x["sonBasvuru"]) < gun)]
 
 
+def sade_kurum(ad):
+    """Kaynaklar aynı kurumu farklı yazar: "A.Ş." ile "Anonim Şirketi", "Genel Müdürlüğü" ile "Genelmüdürlüğü"."""
+    ad = ad.replace("İ", "i").replace("I", "ı").lower()
+    ad = re.sub(r"a\.\s?ş\.?|anonim şirketi|genel\s?müdürlüğü|^t\.c\.", "", ad)
+    return re.sub(r"\W", "", ad)
+
+
+def ayikla_iki_kaynak(ilanlar, gorulen):
+    """Bir işçi alımı hem İŞKUR'da hem Resmî Gazete ya da portalda çıkar; iki kez sayılmasın.
+    Kurumu ve son günü aynı olanlardan sayısı büyük olan kaynak kalır, eşitse İŞKUR dışındaki.
+    Kaynaklardan biri önceden görüldüyse alım yeni değildir, ikisi de çıkar."""
+    grup = collections.defaultdict(lambda: ([], []))
+    for x in ilanlar:
+        if x["tur"] == "isci" and x.get("sonBasvuru"):
+            grup[sade_kurum(x["kurum"]), x["sonBasvuru"]]["iskur.gov.tr" in x["kaynak"]].append(x)
+    at = set()
+    toplam = lambda g: sum(k.get("adet") or 0 for x in g for k in x["kadrolar"])
+    for diger, iskur in grup.values():
+        if diger and iskur:
+            if any(goruldu(x, gorulen) for x in diger + iskur):
+                fazla = diger + iskur
+            else:
+                fazla = diger if toplam(iskur) > toplam(diger) else iskur
+            at.update(map(id, fazla))
+    return [x for x in ilanlar if id(x) not in at]
+
+
 def denetle(x, gun):
     """Sayı ve tarihi yalnızca güvenilir görünüyorsa döndürür: (kisi, son, nedenler)."""
     nedenler = []
@@ -302,7 +329,7 @@ def main():
     # Listeden kısa süre düşüp dönen ilan yeniden "yeni" sayılmasın.
     esik = str(gun - dt.timedelta(days=UNUTMA_GUNU))
     gorulen = {k: v for k, v in durum["gorulen"].items() if v >= esik} | hepsi
-    yeni = yeni_ilanlar(veri["ilanlar"], durum["gorulen"], gun)
+    yeni = yeni_ilanlar(ayikla_iki_kaynak(veri["ilanlar"], durum["gorulen"]), durum["gorulen"], gun)
     if not yeni:
         return bitir("yok", "yeni ilan yok", gorulen=gorulen)
     ogeler, uyari = [], []
