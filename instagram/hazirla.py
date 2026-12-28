@@ -300,6 +300,9 @@ def main():
     a.add_argument("--deneme", action="store_true", help="durumu yok sayıp en son yayımlanan ilanları çizer")
     a = a.parse_args()
     veri = json.loads(pathlib.Path(a.liste).read_text(encoding="utf-8"))
+    # İŞKUR'da il il de bulunan alımların toplu kaydı listede ayrı bölümdedir; hangisinin
+    # kullanılacağına ayikla_iki_kaynak karar verir.
+    veri["ilanlar"] = veri.get("toplu", []) + veri["ilanlar"]
     gun = tarih(a.gun) or dt.datetime.now(dt.timezone(dt.timedelta(hours=3))).date()
     yol = pathlib.Path(a.durum)
     durum = json.loads(yol.read_text(encoding="utf-8")) if yol.exists() else None
