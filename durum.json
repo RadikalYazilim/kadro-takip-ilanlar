@@ -3002,5 +3002,18 @@
 "Mesudiye Belediye Başkanlığı|Mesudiye|2027-02-15|2027-02-17": "2027-01-01",
 "Çeşme Belediye Başkanlığı|Çeşme|Memur": "2027-01-01",
 "Çeşme Belediye Başkanlığı|Çeşme|2027-02-15|2027-02-17": "2027-01-01"
+},
+"turler": {
+"gunluk": {
+"gonderi": "2027-01-01",
+"hikaye": "2027-01-01"
+},
+"dokum": {
+"gonderi": "2027-01-01",
+"hikaye": "2027-01-01"
+}
+},
+"gosterilen": {
+"saglik-kpss-2026-3": "2027-01-01"
 }
 }
