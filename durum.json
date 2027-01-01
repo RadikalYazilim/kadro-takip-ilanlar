@@ -3011,9 +3011,34 @@
 "dokum": {
 "gonderi": "2027-01-01",
 "hikaye": "2027-01-01"
+},
+"akademik": {
+"gonderi": "2027-01-01",
+"hikaye": "2027-01-01"
 }
 },
 "gosterilen": {
-"saglik-kpss-2026-3": "2027-01-01"
+"saglik-kpss-2026-3": "2027-01-01",
+"ak|Zonguldak Bülent Ecevit Üniversitesi|2027-01-04": "2027-01-01",
+"ak|Atılım Üniversitesi|2027-01-04": "2027-01-01",
+"ak|Gaziantep Üniversitesi|2027-01-04": "2027-01-01",
+"ak|Erzincan Binali Yıldırım Üniversitesi|2027-01-04": "2027-01-01",
+"ak|İzmir Ekonomi Üniversitesi|2027-01-04": "2027-01-01",
+"ak|İzmir Demokrasi Üniversitesi|2027-01-04": "2027-01-01",
+"ak|Yaşar Üniversitesi|2027-01-04": "2027-01-01",
+"ak|Anadolu Üniversitesi|2027-01-05": "2027-01-01",
+"ak|Tarsus Üniversitesi|2027-01-05": "2027-01-01",
+"ak|Necmettin Erbakan Üniversitesi|2027-01-05": "2027-01-01",
+"ak|Ağrı İbrahim Çeçen Üniversitesi|2027-01-06": "2027-01-01",
+"ak|Eskişehir Teknik Üniversitesi|2027-01-06": "2027-01-01",
+"ak|Necmettin Erbakan Üniversitesi|2027-01-07": "2027-01-01",
+"ak|İstanbul Beykent Üniversitesi|2027-01-07": "2027-01-01",
+"ak|Milli Savunma Üniversitesi|2027-01-08": "2027-01-01",
+"ak|Düzce Üniversitesi|2027-01-08": "2027-01-01",
+"ak|Tekirdağ Namık Kemal Üniversitesi|2027-01-08": "2027-01-01",
+"ak|Giresun Üniversitesi|2027-01-08": "2027-01-01",
+"ak|Kırklareli Üniversitesi|2027-01-08": "2027-01-01",
+"ak|İstanbul Kültür Üniversitesi|2027-01-08": "2027-01-01",
+"ak|Boğaziçi Üniversitesi|2027-01-08": "2027-01-01"
 }
 }
