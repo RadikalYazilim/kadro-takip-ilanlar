@@ -65,11 +65,12 @@ def zaman(s):
     return dt.datetime.strptime(s, "%Y-%m-%dT%H:%M:%S%z")
 
 
-def gonderi(ig, klasor, adres):
+def gonderi(ig, klasor, adres, iz):
     """Paylaşır. Durum kaydı önceki çalışmada yazılamadıysa hesaptaki aynı gönderiyi bulur ve onu döndürür."""
     metin = (klasor / "metin.txt").read_text(encoding="utf-8")
     son = istek(f"{ig}/media", fields="caption,permalink,timestamp", limit=15).get("data", [])
-    ayni = next((m for m in son if (m.get("caption") or "").split(":")[0] == metin.split(":")[0]), None)
+    iz = iz or metin.split(":")[0]          # "2 Ocak 2027 kadro dökümü" gibi: o günün o türüne özgü söz.
+    ayni = next((m for m in son if iz in (m.get("caption") or "")), None)
     if ayni:
         print("Gönderi hesapta zaten var:", ayni.get("permalink"))
         return ayni
@@ -124,7 +125,7 @@ def main():
             ig = ig or hesap()
             onceki = None
             if t.get("gonderi") != ek["gun"]:
-                onceki = gonderi(ig, klasor, adres + "/" + tur)
+                onceki = gonderi(ig, klasor, adres + "/" + tur, ek.get("iz"))
                 t["gonderi"] = ek["gun"]
                 esik = str(dt.date.fromisoformat(ek["gun"]) - dt.timedelta(days=90))
                 durum["gosterilen"] = {k: v for k, v in durum.get("gosterilen", {}).items() if v >= esik} | (ek.get("gosterilen") or {})

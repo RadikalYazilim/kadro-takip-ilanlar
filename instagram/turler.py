@@ -143,6 +143,65 @@ def kisi(satirlar):
     return ("" if tam else "en az ") + binlik(n) + " kişi" if n else "kişi sayısı ilanlarda"
 
 
+# ---------- açıklama metni
+
+GENEL = {"Personel", "Sözleşmeli personel", "Memur", "İşçi", "Sürekli işçi", "Akademik personel"}
+CAGRI = "Kaydet, iş arayan bir arkadaşına gönder."
+
+
+ILLER = set("""Adana Adıyaman Afyonkarahisar Ağrı Aksaray Amasya Ankara Antalya Ardahan Artvin Aydın Balıkesir Bartın Batman Bayburt Bilecik
+Bingöl Bitlis Bolu Burdur Bursa Çanakkale Çankırı Çorum Denizli Diyarbakır Düzce Edirne Elazığ Erzincan Erzurum Eskişehir Gaziantep Giresun
+Gümüşhane Hakkari Hatay Iğdır Isparta İstanbul İzmir Kahramanmaraş Karabük Karaman Kars Kastamonu Kayseri Kırıkkale Kırklareli Kırşehir Kilis
+Kocaeli Konya Kütahya Malatya Manisa Mardin Mersin Muğla Muş Nevşehir Niğde Ordu Osmaniye Rize Sakarya Samsun Siirt Sinop Sivas Şanlıurfa
+Şırnak Tekirdağ Tokat Trabzon Tunceli Uşak Van Yalova Yozgat Zonguldak""".split())
+
+
+def ve(k):
+    return k[0] if len(k) == 1 else ", ".join(k[:-1]) + " ve " + k[-1]
+
+
+def sade(ad):
+    return re.sub(r"( A\.\s?Ş\.?)?( Genel Müdürlüğü)?$", "", ad)
+
+
+def etiket(ad):
+    """Kurum adından etiket: "Konya Büyükşehir Belediyesi" -> #konyabüyükşehirbelediyesi"""
+    return "#" + re.sub(r"[^a-zçğıöşü]", "", kucuk(sade(ad)))
+
+
+def aranan(ilanlar, akademik_=False):
+    """Insanların arattığı kelimeler: kadro adları, iller, KPSS türleri. Yalnızca ilanlarda yazanlar."""
+    kadro, il, kpss = collections.Counter(), collections.Counter(), set()
+    for x in ilanlar:
+        if x.get("il") in ILLER:        # Listede bazen ilçe adı yazar.
+            il[x["il"]] += 1
+        for k in x["kadrolar"]:
+            kpss |= {s["tur"] for s in k["sartlar"] if s["t"] == "kpss" and re.fullmatch(r"P\d+", str(s.get("tur") or ""))}
+        if tur(x) != "akademik":
+            for u in unvanlar(x):
+                if u not in GENEL and len(u) <= 40:
+                    kadro[u] += sayi(x) or 1
+    s = []
+    if kadro and not akademik_:
+        s.append("Kadrolar: " + ", ".join(kucuk(u) for u, _ in kadro.most_common(10)) + ".")
+    if il:
+        s.append(("İl: " if len(il) == 1 else "İller: ") + ", ".join(i for i, _ in il.most_common(12)) + ".")
+    if kpss:
+        s.append("İlanlarda istenen KPSS puan türleri: " + ve(sorted(kpss, key=lambda p: int(p[1:]))) + ".")
+    return s
+
+
+def aciklama(bas, ozet, liste, kelimeler, etiketler):
+    """İlk satır akışta görünen tek satırdır, alım orada yazar. En çok beş etiket."""
+    son = [OKU, "", NOT, "", " ".join(list(dict.fromkeys(etiketler))[:5])]
+    orta = [*liste, *([""] + kelimeler if kelimeler else [])]
+    m = [bas, "", CAGRI, "", ozet, *orta, "", *son]
+    while len("\n".join(m)) > 2100 and orta:
+        orta.pop()
+        m = [bas, "", CAGRI, "", ozet, *orta, "", *son]
+    return "\n".join(m)
+
+
 # ---------- çizim
 
 def ciz(yol, govde, css, hikaye=False):
@@ -265,8 +324,8 @@ def kurum_dokumu(ilanlar, gun, gosterilen):
             tr = {"memur": "Memur ve sözleşmeli alımı", "belediye": "Belediye memurluğu", "isci": "İşçi alımı"}[tur(g[0])]
             aday.append((n, dict(kimlik=no, kurum=ad, baslik=iki_satir(ad), alt=tr, toplam=n, son=str(son), panel=pan,
                                  ayak=f"<b>Son başvuru {gun_ay(son)} {son.year}</b>",
-                                 metin=f"{ad} {binlik(n)} kişi alıyor.\n\n" + "\n".join(f"• {u}: {binlik(a)}" for p in pan for u, a in p["satir"][:8])
-                                 + f"\n\nSon başvuru {gun_ay(son)} {son.year}.")))
+                                 bas=f"{ad} {binlik(n)} kişi alıyor. Son başvuru {gun_ay(son)} {son.year}.",
+                                 liste=[f"• {u}: {binlik(a)}" for p in pan for u, a in p["satir"][:8]], ilanlar=g)))
     return max(aday, key=lambda t: t[0])[1] if aday else None
 
 
@@ -312,8 +371,9 @@ def konu_dokumu(ilanlar, gun, gosterilen):
         n = sum(s[1] for p in pan for s in p["satir"])
         aday.append((once, -n, dict(
             kimlik="konu|" + no, kurum=" ".join(bas), baslik=bas, alt=("En büyük 40 alım" if kesik else alt), toplam=n, panel=pan, ayak=OKU,
-            metin=f"{' '.join(bas)}: {alt[0].lower() + alt[1:] if alt[0] != 'İ' else alt}, {len(kal)} alımda {binlik(n)} kişi.\n\n"
-                  + "\n".join(f"• {k[0]}: {binlik(a)} kişi, son gün {gun_ay(k[1])}" for a, _, k in duz[:10]))))
+            bas=f"{' '.join(bas)}: {len(kal)} alımda {binlik(n)} kişi. {alt}.",
+            liste=[f"• {k[0]}: {binlik(a)} kişi, son gün {gun_ay(k[1])}" for a, _, k in duz[:10]],
+            ilanlar=[x for x, _, s in acik if sec(x, s)])))
     return min(aday, key=lambda t: t[:2])[2] if aday else None
 
 
@@ -331,8 +391,11 @@ def dokum(cikti, ilanlar, gun, durum):
         return None
     dokum_ciz(cikti / "01.jpg", d, False)
     dokum_ciz(cikti / "hikaye.jpg", d, True)
-    return (f"{gun_ay(gun)} {gun.year} kadro dökümü: {d['metin']}\n\n{OKU}\n\n{NOT}\n\n#kadro #memuralımı #kpss #kamupersonelalımı #personelalımı",
-            {d["kimlik"]: str(gun)}, f"{d['kurum']}, {d['toplam']} kişi")
+    iz = f"{gun_ay(gun)} {gun.year} kadro dökümü"
+    bas, _, kalan = d.get("metin", "").partition("\n\n")           # Elle hazırlanmış dökümün metni hazırdır.
+    etk = ["#kpss", "#memuralımı", "#personelalımı"] + ([etiket(d["kurum"])] if not d["kimlik"].startswith("konu|") else []) + ["#kamupersonelalımı"]
+    return (aciklama(d.get("bas") or bas, iz + ":", d.get("liste") or kalan.split("\n"), aranan(d.get("ilanlar", [])), etk),
+            {d["kimlik"]: str(gun)}, f"{d['kurum']}, {d['toplam']} kişi", iz)
 
 
 # ---------- akademik
@@ -398,10 +461,15 @@ def akademik(cikti, ilanlar, gun, durum):
         akademik_ciz(cikti / ad, sat, alt, hikaye)
     u = len({k for _, k, _ in sat})
     sirali = sorted(sat, key=lambda t: -t[2]["n"])
-    m = (f"{gun_ay(gun)} {gun.year} akademik kadrolar: {kucuk(alt[0]) + alt[1:]}, {u} üniversitede {kisi(sat)}.\n\n"
-         + "\n".join(f"• {k}: {adet(v)} kişi, son gün {gun_ay(s)}" for s, k, v in sirali[:12])
-         + f"\n\n{OKU}\n\n{NOT}\n\n#akademikkadro #öğretimüyesi #araştırmagörevlisi #öğretimgörevlisi #üniversite")
-    return m, {no(t): str(gun) for t in sat}, f"{u} üniversite, {kisi(sat)}"
+    iz = f"{gun_ay(gun)} {gun.year} akademik kadrolar"
+    uzun = {"Profesör": "profesör", "Doçent": "doçent", "Doktor Öğretim Üyesi": "doktor öğretim üyesi",
+            "Araştırma Görevlisi": "araştırma görevlisi", "Öğretim Görevlisi": "öğretim görevlisi"}
+    var = [b for a, b in uzun.items() if any(v["c"][a] for *_, v in sat)]
+    m = aciklama(f"{u} üniversitede {kisi(sat)} için akademik kadro. {alt}.", iz + ":",
+                 [f"• {k}: {adet(v)} kişi, son gün {gun_ay(s)}" for s, k, v in sirali[:12]],
+                 ["Kadrolar: " + ", ".join(var) + "."] if var else [],
+                 ["#akademikkadro", "#öğretimüyesi", "#araştırmagörevlisi", "#öğretimgörevlisi", "#akademikilan"])
+    return m, {no(t): str(gun) for t in sat}, f"{u} üniversite, {kisi(sat)}", iz
 
 
 # ---------- günün bütün ilanları
@@ -429,6 +497,32 @@ def satir_tablosu(t, satirlar, satir_boyu=None):
     b = satir_boyu or (50 if t == "akademik" else 86)
     return (f'<table class={t} style="height:{min(1040, 56 + len(satirlar) * b)}px"><colgroup><col style="width:{410 if t == "akademik" else 400}px"><col>'
             f'<col style="width:130px"><col style="width:110px"></colgroup><tr><th>{"Üniversite" if t == "akademik" else "Kurum"}<th>Kadro<th>Son gün<th class=n>Kişi</tr>{o}</table>')
+
+
+def one_cikan(hepsi):
+    """Kapağa yazılacak alım: (son gün, kurum, satır, akademik mi). Sayısı ve son günü kesin olanların en büyüğü;
+    akademik olmayan 20 kişilik bir alım varsa daha çok kişiyi ilgilendirdiği için o öne geçer."""
+    ak = lambda v: all(AKADEMIK.search(kucuk(u)) for u in v["u"])
+    a = sorted(((s, k, v, ak(v)) for s, k, v in hepsi if s and v["tam"] and v["n"] >= 2), key=lambda t: -t[2]["n"])
+    return next((t for t in a if not t[3] and t[2]["n"] >= 20), a[0] if a else None)
+
+
+def one_cikan_kapak(one, hepsi, gun, kurum_s):
+    s, k, v, ak = one
+    ad = sade(k)
+    ad = ad if len(ad) <= 60 else ad[:59].rsplit(" ", 1)[0] + "…"
+    ne = "akademik personel alıyor" if ak else "kişi alıyor"
+    u = v["u"]                                  # Genel adlı bir kadro da varsa unvan yazılmaz, hepsi o unvandan sanılmasın.
+    alt = " ve ".join([u[0]] + [kucuk(a) for a in u[1:]]) if len(u) <= 2 and not ak and not GENEL & set(u) else ""
+    digerleri = sorted((t for t in hepsi if t[2] is not v and t[2]["n"] and t[2]["tam"]), key=lambda t: -t[2]["n"])[:3]
+    boy = 104 if len(ad) <= 22 else 84 if len(ad) <= 34 else 70
+    n = binlik(v["n"])
+    css = f""".on{{flex:1;background:var(--k);color:#fff;padding:54px 56px 44px;display:flex;flex-direction:column}}.on .t{{font-size:34px;font-weight:700}}.on h1{{font-size:{boy}px;margin-top:auto}}.on .x{{font-size:{min(460, 1500 // len(n))}px;margin-top:44px}}.on .k{{font-size:76px;font-weight:800;margin-top:30px;line-height:1}}.on p{{font-size:40px;font-weight:500;margin-top:20px;line-height:1.2}}
+.dg{{padding:26px 56px 14px}}.dg h2{{font-size:32px;font-weight:800;margin-bottom:8px}}.dg div{{display:flex;justify-content:space-between;align-items:center;gap:20px;border-top:2px solid #d9d2ce;font-size:33px;height:62px}}.dg span{{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.25}}.dg b{{font-size:38px;font-weight:800;color:var(--k)}}"""
+    d = "".join(f"<div><span>{e(q)}</span><b>{binlik(w['n'])}</b></div>" for _, q, w in digerleri)
+    return (f"<div class=on><div class=t>{gun_ay(gun)} {gun.year}, yeni ilanlar</div><h1>{e(ad)}</h1><div class=x>{n}</div><div class=k>{ne}</div>"
+            f"<p>{e(alt) + '<br>' if alt else ''}Son başvuru {gun_ay(s)}</p></div>"
+            + (f"<div class=dg><h2>Bugün {kurum_s} kurumun ilanı var</h2>{d}</div>" if d else "") + ayak("Kaydır"), css)
 
 
 def gunluk_sayfalar(ilanlar, gun):
@@ -464,7 +558,8 @@ def gunluk_sayfalar(ilanlar, gun):
             o += f'<div class=q><div><b>{AD[t]}</b><span>{sol}</span></div>' + (
                 f'<div class=x>{"" if tam else "<small>en az</small>"}{binlik(m)}</div>' if m else "<span>kişi sayısı ilanlarda</span>") + "</div>"
         return b + f"<div class=li>{o}</div>" + ayak(sag), KAPAK_CSS
-    sayfalar = [kapak("Kaydır", False)]
+    one = one_cikan(hepsi)
+    sayfalar = [one_cikan_kapak(one, hepsi, gun, kurum_s) if one else kapak("Kaydır", False)]
     for i, (ad, alt, t, satirlar) in enumerate(S, 2):
         sayfalar.append((f"<div class=h><h1>{ad}</h1><p>{alt}</p></div><div class=kutu>{satir_tablosu(t, satirlar)}</div>" + ayak(f"{i}/{n}"), LISTE_CSS))
     ek = f"Yer kalmadığı için {eksik} satır burada yok. " if eksik else ""
@@ -490,14 +585,18 @@ def gunluk(cikti, ilanlar, gun, durum, ham):
     for s, k, v in hepsi:
         ks.setdefault(k, []).append((s, k, v))
     sira = sorted(ks.items(), key=lambda t: -toplam(t[1])[0])
-    m = [f"{gun_ay(gun)} {gun.year}: listeye yeni eklenen kadrolar. {len(ks)} kurum, {kisi(hepsi)}.", ""]
+    one = one_cikan(hepsi)
+    iz = f"{gun_ay(gun)} {gun.year}: listeye yeni eklenen kadrolar"
+    liste = []
     for k, g in sira[:10]:
         sonlar = {s for s, *_ in g}
-        m.append(f"• {k}: {kisi(g).replace('ilanlarda', 'ilanda')}. " + (f"Son başvuru {gun_ay(next(iter(sonlar)))}" if len(sonlar) == 1 and None not in sonlar else "Son günler ilanlarda"))
+        liste.append(f"• {k}: {kisi(g).replace('ilanlarda', 'ilanda')}. " + (f"Son başvuru {gun_ay(next(iter(sonlar)))}" if len(sonlar) == 1 and None not in sonlar else "Son günler ilanlarda"))
     if len(sira) > 10:
-        m.append(f"• {len(sira) - 10} kurum daha")
-    m += ["", f"Sana uyan ilanı kaydet. {OKU}", "", NOT, "", "#kadro #memuralımı #kpss #kamupersonelalımı #sözleşmelipersonel"]
-    return "\n".join(m), {}, f"{len(ks)} kurum, {kisi(hepsi)}"
+        liste.append(f"• {len(sira) - 10} kurum daha")
+    bas = f"{sade(one[1])} {binlik(one[2]['n'])} {'akademik personel' if one[3] else 'kişi'} alıyor. Son başvuru {gun_ay(one[0])}." if one else f"Bugün {len(ks)} kurumun ilanı eklendi."
+    m = aciklama(bas, f"{iz}. {len(ks)} kurum, {kisi(hepsi)}.", liste, aranan(yeni),
+                 ["#kpss", "#memuralımı", "#personelalımı"] + ([etiket(one[1])] if one else []) + ["#işilanları"])
+    return m, {}, f"{len(ks)} kurum, {kisi(hepsi)}", iz
 
 
 # ---------- akış
@@ -540,7 +639,7 @@ def main():
                     for p in elle.iterdir():
                         shutil.copy(p, k / p.name)
                     s = json.loads((elle / "ek.json").read_text(encoding="utf-8")) if (elle / "ek.json").exists() else {}
-                    s = (None, s, "elle hazırlandı")
+                    s = (None, s, "elle hazırlandı", None)
                 elif yapilan.get("gonderi") == str(gun):
                     # Gönderi çıktı, hikâye çıkmadı: görsel dalındaki hazır hikâye kullanılır, yoksa bırakılır.
                     rapor.append(f"{ad}: yalnızca hikâye kaldı"); k.rmdir()
@@ -552,10 +651,10 @@ def main():
                 rapor.append(f"{ad}: HATA {type(x).__name__}: {x}"); shutil.rmtree(k, ignore_errors=True); continue
             if s is None:
                 rapor.append(f"{ad}: uygun ilan yok"); k.rmdir(); continue
-            metin, gosterilen, ozet = s
+            metin, gosterilen, ozet, iz = s
             if metin:
                 (k / "metin.txt").write_text(metin[:2200], encoding="utf-8")
-            ek = {"gun": str(gun), "saat": "%02d:%02d" % saat, "gosterilen": gosterilen}
+            ek = {"gun": str(gun), "saat": "%02d:%02d" % saat, "gosterilen": gosterilen, "iz": iz}
             if ad == "gunluk":
                 esik = str(gun - dt.timedelta(days=h.UNUTMA_GUNU))
                 ek["gorulen"] = {a: b for a, b in durum["gorulen"].items() if b >= esik} | {a: str(gun) for x in ham for a in h.anahtarlar(x)}
