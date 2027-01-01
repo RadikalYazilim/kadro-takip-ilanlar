@@ -1,0 +1,15 @@
+@font-face{font-family:S;font-weight:400;src:url(yazi/SofiaSans-400.ttf)}
+@font-face{font-family:S;font-weight:500;src:url(yazi/SofiaSans-500.ttf)}
+@font-face{font-family:S;font-weight:700;src:url(yazi/SofiaSans-700.ttf)}
+@font-face{font-family:S;font-weight:800;src:url(yazi/SofiaSans-800.ttf)}
+@font-face{font-family:X;font-weight:900;src:url(yazi/SofiaSansExtraCondensed-900.ttf)}
+*{box-sizing:border-box;margin:0}
+:root{--k:#d3131f;--s:#1a1512;--g:#5c524d}
+body{width:1080px;background:#fff;color:var(--s);font-family:S;display:flex;flex-direction:column;overflow:hidden}
+.x{font-family:X;font-weight:900;line-height:.8}
+header{background:var(--k);color:#fff}
+body{position:relative}
+h1{font-weight:800;line-height:.98;letter-spacing:-.015em}
+footer{border-top:5px solid var(--s);margin:0 56px;padding:20px 0 34px;display:flex;justify-content:space-between;align-items:baseline;font-size:27px;color:var(--g)}
+footer b{color:var(--s);font-weight:800;font-size:32px}
+.hik footer{padding-bottom:230px}

@@ -1,0 +1,242 @@
+{
+ "kimlik": "saglik-kpss-2026-3",
+ "kaynak": "https://www.resmigazete.gov.tr/ilanlar/eskiilanlar/2026/12/20261230-4-2.pdf",
+ "kurum": "Sağlık Bakanlığı",
+ "baslik": [
+  "Sağlık",
+  "Bakanlığı"
+ ],
+ "alt": "Sözleşmeli personel, KPSS-2026/3",
+ "toplam": 29061,
+ "son": "2027-01-07",
+ "ayak": "Tercih ÖSYM'den, <b>son gün 7 Ocak 2027</b>",
+ "metin": "Sağlık Bakanlığı KPSS-2026/3 ile sözleşmeli personel alıyor: lisans 16.857, önlisans 9.582, lise 2.622 kişi.\n\nEn çok alım yapılan unvanlar: hemşire 12.966, ebe 3.246, tıbbi sekreter 2.554.\n\nTercihler ÖSYM üzerinden yapılıyor, son gün 7 Ocak 2027, saat 23.59.",
+ "panel": [
+  {
+   "ad": "Lisans",
+   "alt": "",
+   "satir": [
+    [
+     "Hemşire",
+     11263
+    ],
+    [
+     "Ebe",
+     3239
+    ],
+    [
+     "Büro personeli",
+     982
+    ],
+    [
+     "Fizyoterapist",
+     325
+    ],
+    [
+     "Diyetisyen",
+     188
+    ],
+    [
+     "Klinik psikolog",
+     150
+    ],
+    [
+     "Sosyal çalışmacı",
+     146
+    ],
+    [
+     "Çocuk gelişimcisi",
+     143
+    ],
+    [
+     "Mühendis",
+     115
+    ],
+    [
+     "Dil ve konuşma terapisti",
+     61
+    ],
+    [
+     "Perfüzyonist",
+     52
+    ],
+    [
+     "Psikolog",
+     50
+    ],
+    [
+     "Odyolog",
+     41
+    ],
+    [
+     "Mimar",
+     36
+    ],
+    [
+     "Sağlık fizikçisi",
+     24
+    ],
+    [
+     "İş ve uğraşı terapisti",
+     21
+    ],
+    [
+     "Biyolog",
+     20
+    ],
+    [
+     "Diğer teknik personel",
+     1
+    ]
+   ]
+  },
+  {
+   "ad": "Lise",
+   "alt": "",
+   "satir": [
+    [
+     "Hemşire",
+     1703
+    ],
+    [
+     "Teknisyen",
+     526
+    ],
+    [
+     "İlk ve acil yardım",
+     315
+    ],
+    [
+     "Tıbbi sekreter",
+     21
+    ],
+    [
+     "Röntgen",
+     21
+    ],
+    [
+     "Çevre sağlığı",
+     17
+    ],
+    [
+     "Ebe",
+     7
+    ],
+    [
+     "Anestezi",
+     7
+    ],
+    [
+     "Laboratuvar",
+     5
+    ]
+   ]
+  },
+  {
+   "ad": "Önlisans",
+   "alt": "Tekniker dışındakiler sağlık teknikeri",
+   "satir": [
+    [
+     "Tıbbi sekreter",
+     2533
+    ],
+    [
+     "İlk ve acil yardım",
+     1791
+    ],
+    [
+     "Röntgen",
+     1644
+    ],
+    [
+     "Laboratuvar",
+     605
+    ],
+    [
+     "Ağız diş sağlığı",
+     590
+    ],
+    [
+     "Anestezi",
+     343
+    ],
+    [
+     "Diyaliz",
+     342
+    ],
+    [
+     "Tekniker",
+     290
+    ],
+    [
+     "Eczane",
+     239
+    ],
+    [
+     "Çevre sağlığı",
+     205
+    ],
+    [
+     "Fizik tedavi",
+     192
+    ],
+    [
+     "Elektronörofizyoloji",
+     168
+    ],
+    [
+     "Patolojik anatomi",
+     162
+    ],
+    [
+     "Odyometri",
+     109
+    ],
+    [
+     "Ortopedi",
+     62
+    ],
+    [
+     "Evde bakım",
+     56
+    ],
+    [
+     "Yaşlı bakım",
+     55
+    ],
+    [
+     "Nükleer tıp",
+     42
+    ],
+    [
+     "Ameliyat",
+     42
+    ],
+    [
+     "Optisyen",
+     35
+    ],
+    [
+     "Diş protez",
+     21
+    ],
+    [
+     "İş ve uğraşı terapisi",
+     21
+    ],
+    [
+     "Radyoterapi",
+     20
+    ],
+    [
+     "Podolog",
+     11
+    ],
+    [
+     "Adli tıp",
+     4
+    ]
+   ]
+  }
+ ]
+}
