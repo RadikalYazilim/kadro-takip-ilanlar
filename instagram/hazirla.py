@@ -66,6 +66,7 @@ def sade_kurum(ad):
     """Kaynaklar aynı kurumu farklı yazar: "A.Ş." ile "Anonim Şirketi", "Genel Müdürlüğü" ile "Genelmüdürlüğü"."""
     ad = ad.replace("İ", "i").replace("I", "ı").lower()
     ad = re.sub(r"a\.\s?ş\.?|anonim şirketi|genel\s?müdürlüğü|^t\.c\.", "", ad)
+    ad = ad.replace("devlet demiryolları", "tcdd")
     return re.sub(r"\W", "", ad)
 
 
