@@ -3277,8 +3277,8 @@
 "hikaye": "2027-01-02"
 },
 "dokum": {
-"gonderi": "2027-01-01",
-"hikaye": "2027-01-01"
+"gonderi": "2027-01-02",
+"hikaye": "2027-01-02"
 },
 "akademik": {
 "gonderi": "2027-01-01",
@@ -3307,6 +3307,7 @@
 "ak|Giresun Üniversitesi|2027-01-08": "2027-01-01",
 "ak|Kırklareli Üniversitesi|2027-01-08": "2027-01-01",
 "ak|İstanbul Kültür Üniversitesi|2027-01-08": "2027-01-01",
-"ak|Boğaziçi Üniversitesi|2027-01-08": "2027-01-01"
+"ak|Boğaziçi Üniversitesi|2027-01-08": "2027-01-01",
+"kurum|Konya Büyükşehir Belediyesi|2027-02-11": "2027-01-02"
 }
 }
